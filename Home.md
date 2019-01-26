@@ -28,16 +28,16 @@ https://i.ebayimg.com/images/i/160779027104-0-1/s-l1000.jpg
  (1) CNC laser paper cutter from DVD drive  
     https://youtu.be/HBW1UL7eVQQ
 
- (2)Diy ardunio based paper cutting machine  
+ (2) Diy ardunio based paper cutting machine  
 https://youtu.be/M6Vu3OT-UKg
 
- (3)Automatic paper cutting machine by using geneva mechanism  
+ (3) Automatic paper cutting machine by using geneva mechanism  
 https://youtu.be/r3qf05HkfT8
 
- (4)Printing press paper cutting machine   
+ (4) Printing press paper cutting machine   
 https://youtu.be/l4N_r_UllKg
 
- (5)Hydrualic paper cutting machine  
+ (5) Hydrualic paper cutting machine  
 https://youtu.be/UIK0TwfPOCI
 
 ## COMPONENTS AND SUB-COMPONENTS USED
@@ -54,6 +54,6 @@ Sub-Components
 (4) slider  
 (5) nuts  
 (6) roller from scrap printer  
-(7)3D printed gear  
-(8)Blade  
-(9)Battery and Wires
+(7) 3D printed gear  
+(8) Blade  
+(9) Battery and Wires
