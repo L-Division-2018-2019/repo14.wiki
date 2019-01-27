@@ -4,6 +4,11 @@
 
  Paper cutting machines revolutionized the world of scrap booking,sign making and other applications for consumers graphic design. Instead of having to purchase components such as stickers,letters,die cuts and shapes,a paper cutting machine allows us to make our own components to use on signs,scrapbooks,pictures and other application.Paper cutting machine is also used for many other purposes like in printing presses, in offices,industries,etc.[1]
 
+#INFORMATION FROM SOURCES
+
+searching through the internet,and you tube videos,the information of some of the existing sources that was found was ,the stack paper cutters cut up to 800 sheets in 1 pass,rotary paper cutters with a quick slide from right to left are easy to use,paper perforators and scorers make elegant wedding cards,paper creaser machines make fantastic additions to any print shop,guillotine paper cutters are perfect for low volumes and many more such existing products provide the outcome of cutting the paper in desired manner .[2]
+
+
 ## EXISTING SOLUTIONS FOR THE NEED STATEMENT
 
  (1) Stack Paper Cutting Machine  
@@ -61,23 +66,24 @@ Sub-Components
 
 ## Different Mechanism Used For Paper Cutting Machine
  ### By Using Geneva Mechanism
-  This mechanism needs motor,chain sprocket,roller,cutter and spring.Two rollers are mounted according to the required distance the belt is mounted on the rollers on which the paper is placed.The roller shaft is coupled with Geneva drive.The Geneva drive shaft is coupled with motor shaft hence when power is supplied to the motor ,the rollers rotate with a certain time delay according to the Geneva drive and the chain drive moves along the rollers.Motor connecting to the chain sprockets and the sprocket connecting to the Geneva mechanism.Motor has been on,so that Geneva starts roll the paper roll.One roller has fixed on to another roller connecting in Geneva wheel. Cutter is fixed to the spring .Motor shaft connect to cutter wire, motor starts rotating upon down motion there by cutting the paper this is the automatic paper cutting machine by Geneva mechanism.[2]
+  This mechanism needs motor,chain sprocket,roller,cutter and spring.Two rollers are mounted according to the required distance the belt is mounted on the rollers on which the paper is placed.The roller shaft is coupled with Geneva drive.The Geneva drive shaft is coupled with motor shaft hence when power is supplied to the motor ,the rollers rotate with a certain time delay according to the Geneva drive and the chain drive moves along the rollers.Motor connecting to the chain sprockets and the sprocket connecting to the Geneva mechanism.Motor has been on,so that Geneva starts roll the paper roll.One roller has fixed on to another roller connecting in Geneva wheel. Cutter is fixed to the spring .Motor shaft connect to cutter wire, motor starts rotating upon down motion there by cutting the paper this is the automatic paper cutting machine by Geneva mechanism.[3]
   
 https://www.kitsguru.com/image/cache/data/mechanical/LGME037/paper%20cutter-500x505.JPG  
  ## By Using Laser Mechanism 
 There are many different methods in cutting using lasers,with different tyoes used to cut different material.The laser cutting process of paper,as with most wood materials,is a therochemical decomposition process.the process used fpr paper cutting is vaporization process.when the laser beam reaches the surface of the work piece it heats up the material to its evaporation temperature and causes the material to sublimate.
-   The energy from the laser beam interacts with the paper material to break chemical bonds and thus disrupt structure of material.when cutting of material such as paper,cardboard or pulp,this degradation process has the  effect of reducing the large cellulose molecules down to their elemental constituent,which are carbon,hydrogen and oxygen.Thus ,laser cutting imply low possible health hazard that could be caused by the fumed chemical compounds or the compounds that stay on the cut surface.Laser light significantly differs from ordinary light by its unique characteristics..Laser lights has the photons of same frequency,wavelength and phase .in comparison to ordinary light,laser beams are highly directional,have high power density and better focusing characteristics. This enables the laser beam to used for material processing.[3] 
+   The energy from the laser beam interacts with the paper material to break chemical bonds and thus disrupt structure of material.when cutting of material such as paper,cardboard or pulp,this degradation process has the  effect of reducing the large cellulose molecules down to their elemental constituent,which are carbon,hydrogen and oxygen.Thus ,laser cutting imply low possible health hazard that could be caused by the fumed chemical compounds or the compounds that stay on the cut surface.Laser light significantly differs from ordinary light by its unique characteristics..Laser lights has the photons of same frequency,wavelength and phase .in comparison to ordinary light,laser beams are highly directional,have high power density and better focusing characteristics. This enables the laser beam to used for material processing.[4] 
 
 https://www.lasercuttingmachines.co.in/wp-content/uploads/2015/11/CMA1390-optimise-300x200.jpg
 ##  By Using Cam Mechanism
- The paper cutting machine also works on the principle of cam mechanism .The rotating cam is connected to the cutting tool that is placed or made to move along a guide.The project should consists of one chain drive which is connected to a cam mechanism.Driven plate is connected to the cam which conveys the paper from the paper roll.The working principle is,when we rotate the hand lever it will turn the pin which is attached to the driven plate.Driven plate is connected to the conveyor which rolls the paper and spring acted knife cuts the paper. Driven plate consists of four slots it maintains the time gap to cut the paper.[4]
+ The paper cutting machine also works on the principle of cam mechanism .The rotating cam is connected to the cutting tool that is placed or made to move along a guide.The project should consists of one chain drive which is connected to a cam mechanism.Driven plate is connected to the cam which conveys the paper from the paper roll.The working principle is,when we rotate the hand lever it will turn the pin which is attached to the driven plate.Driven plate is connected to the conveyor which rolls the paper and spring acted knife cuts the paper. Driven plate consists of four slots it maintains the time gap to cut the paper.[5]
 
 https://i.pinimg.com/originals/24/27/76/24277694494ed1b1ad98f8c68d473aa9.gif
 
 
 ## References
-[1]https://smallbusiness.chron.com/paper-cutting-machine-technology-34124.html  
-[2]http://www.ijlera.com/vol2-iss5.html  
-[3]https://www.researchgate.net/publication/284786183_Possibilities_of_Laser_Processing_of_Paper_Materials
-[4]http://retechprojects.com/mechpdf/production/REMF-185%20DESIGN%20AND%20FABRICATION%20OF%20PORTABLE%20PAPER%20CUTTING%20MACHINE.pdf
+[1]https://smallbusiness.chron.com/paper-cutting-machine-technology-34124.html
+[2]https://www.machine-solution.com  
+[3]http://www.ijlera.com/vol2-iss5.html  
+[4]https://www.researchgate.net/publication/284786183_Possibilities_of_Laser_Processing_of_Paper_Materials
+[5]http://retechprojects.com/mechpdf/production/REMF-185%20DESIGN%20AND%20FABRICATION%20OF%20PORTABLE%20PAPER%20CUTTING%20MACHINE.pdf
  
