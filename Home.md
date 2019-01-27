@@ -51,8 +51,15 @@ https://youtu.be/UIK0TwfPOCI
 (1) Arduino Mega  
 (2) Oled Display  
 (3) Nema17 stepper motor  
-(4) A4988 Stepper driver  
-(5) PCB Terminal  
+        NEMA 17 Stepper motor. A NEMA 17 stepper motor is a stepper motor with a 1.7 x 1.7 inch (43.18 x 43.18 mm) faceplate. The NEMA 17 is larger and generally heavier than for example a NEMA 14, but this also means it has more room to put a highertorque.
+The speed of the motor is controlled by the frequency of the pulses. The stepper motor is used for precise positioning with a motor, such as hard disk drives, robotics, antennas, telescopes, and some toys. Stepper motors cannot run at high speeds, but have a high holding torque.
+![Nema 17 Stepper Motor](https://images-na.ssl-images-amazon.com/images/I/61n4yD2-UjL._SX679_.jpg)
+(4) A4988 Stepper driver 
+        Based on Allegro’s A4988 microstepping bipolar stepper motor driver. The driver features adjustable current limiting, overcurrent and overtemperature protection, and five different microstep resolutions (down to 1/16-step). It operates from 8 – 35 V and can deliver up to approximately 1 A per phase without a heat sink or forced air flow (it is rated for 2 A per coil with sufficient additional cooling).  
+![A4988 Datasheet](https://www.sunrom.com/img/p/745/745_800.jpg) 
+(5) PCB Terminal 
+![PCB Terminal](https://www.google.com/url?sa=i&source=images&cd=&ved=&url=https%3A%2F%2Fwww.indiamart.com%2Fproddetail%2Fpcb-terminal-blocks-6919494455.html&psig=AOvVaw1Ut1lzd6du9q0hj9dtsJJK&ust=1548673275706749)
+ 
 Sub-Components  
 (1) Acrylic sheet  
 (2) ALU channel  
