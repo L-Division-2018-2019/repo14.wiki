@@ -29,7 +29,7 @@ https://i.ebayimg.com/images/i/160779027104-0-1/s-l1000.jpg
 (1) CNC laser paper cutter from DVD drive  
 https://youtu.be/HBW1UL7eVQQ  
 
-(2) Diy ardunio based paper cutting machine  
+(2) Diy arduino based paper cutting machine  
 https://youtu.be/M6Vu3OT-UKg  
 
 (3) Automatic paper cutting machine by using geneva mechanism  
@@ -43,7 +43,7 @@ https://youtu.be/UIK0TwfPOCI
 
 ## COMPONENTS AND SUB-COMPONENTS USED
  ### Components
-(1) Ardunio Mega  
+(1) Arduino Mega  
 (2) Oled Display  
 (3) Nema17 stepper motor  
 (4) A4988 Stepper driver  
