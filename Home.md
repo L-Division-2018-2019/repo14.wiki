@@ -56,8 +56,7 @@ The speed of the motor is controlled by the frequency of the pulses. The stepper
 ![Nema 17 Stepper Motor](https://images-na.ssl-images-amazon.com/images/I/61n4yD2-UjL._SX679_.jpg)
 
 (4) A4988 Stepper driver 
-
-        Based on Allegro’s A4988 microstepping bipolar stepper motor driver. The driver features adjustable current limiting, overcurrent and overtemperature protection, and five different microstep resolutions (down to 1/16-step). It operates from 8 – 35 V and can deliver up to approximately 1 A per phase without a heat sink or forced air flow (it is rated for 2 A per coil with sufficient additional cooling).  
+           Based on Allegro’s A4988 microstepping bipolar stepper motor driver. The driver features adjustable current limiting, overcurrent and overtemperature protection, and five different microstep resolutions (down to 1/16-step). It operates from 8 – 35 V and can deliver up to approximately 1 A per phase without a heat sink or forced air flow (it is rated for 2 A per coil with sufficient additional cooling).  
 ![A4988 Datasheet](https://www.sunrom.com/img/p/745/745_800.jpg) 
 (5) PCB Terminal 
 ![PCB Terminal](https://www.google.com/url?sa=i&source=images&cd=&ved=&url=https%3A%2F%2Fwww.indiamart.com%2Fproddetail%2Fpcb-terminal-blocks-6919494455.html&psig=AOvVaw1Ut1lzd6du9q0hj9dtsJJK&ust=1548673275706749)
