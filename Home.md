@@ -49,19 +49,29 @@ https://youtu.be/UIK0TwfPOCI
 ## COMPONENTS AND SUB-COMPONENTS USED
  ### Components
 (1) Arduino Mega  
-(2) Oled Display
-         OLED (Organic Light Emitting Diodes) is a flat light emitting technology, made by placing a series of organic thin films between two conductors. When electrical current is applied, a bright light is emitted. OLEDs are emissive display that do not require a backlight and so are thinner and more efficient than LCD displays (which do require a white backlight).  
-![OLED Display](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjUz9iX1Y_gAhUIFHIKHT5TD-4QjRx6BAgBEAU&url=https%3A%2F%2Fwww.makerlab-electronics.com%2Fproduct%2F1-3-i2c-oled-display%2F&psig=AOvVaw3QwOjhO9kZiSEq-_fUhXdF&ust=1548737031593750)
+         The Arduino MEGA ADK is a microcontroller board based on the ATmega2560. It has a USB host interface to connect with Android based phones, based on the MAX3421e IC. It has 54 digital input/output pins (of which 15 can be used as PWM outputs), 16 analog inputs, 4 UARTs (hardware serial ports), a 16 MHz crystal oscillator, a USB connection, a power jack, an ICSP header, and a reset button.[3]
+https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwiAoMma1o_gAhWKXisKHdTbBNwQjRx6BAgBEAU&url=https%3A%2F%2Fstore.arduino.cc%2Fusa%2Farduino-mega-2560-rev3&psig=AOvVaw3bJPaYgUJ3bN7wZF1HBF9l&ust=1548737305729396
+
+(2) Oled Display  
+OLED (Organic Light Emitting Diodes) is a flat light emitting technology, made by placing a series of organic thin films between two conductors. When electrical current is applied, a bright light is emitted. OLEDs are emissive display that do not require a backlight and so are thinner and more efficient than LCD displays (which do require a white backlight).[4]  
+https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjUz9iX1Y_gAhUIFHIKHT5TD-4QjRx6BAgBEAU&url=https%3A%2F%2Fwww.makerlab-electronics.com%2Fproduct%2F1-3-i2c-oled-display%2F&psig=AOvVaw3QwOjhO9kZiSEq-_fUhXdF&ust=1548737031593750
+
 (3) Nema17 stepper motor  
          A NEMA 17 stepper motor is a stepper motor with a 1.7 x 1.7 inch (43.18 x 43.18 mm) faceplate. The NEMA 17 is larger and generally heavier than for example a NEMA 14, but this also means it has more room to put a highertorque.
-The speed of the motor is controlled by the frequency of the pulses. The stepper motor is used for precise positioning with a motor, such as hard disk drives, robotics, antennas, telescopes, and some toys. Stepper motors cannot run at high speeds, but have a high holding torque.
-![Nema 17 Stepper Motor](https://images-na.ssl-images-amazon.com/images/I/61n4yD2-UjL._SX679_.jpg)
+The speed of the motor is controlled by the frequency of the pulses. The stepper motor is used for precise positioning with a motor, such as hard disk drives, robotics, antennas, telescopes, and some toys. Stepper motors cannot run at high speeds, but have a high holding torque.[5]  
+https://images-na.ssl-images-amazon.com/images/I/61n4yD2-UjL._SX679_.jpg
 
-(4) A4988 Stepper driver 
-         Based on Allegro’s A4988 microstepping bipolar stepper motor driver. The driver features adjustable current limiting, overcurrent and overtemperature protection, and five different microstep resolutions (down to 1/16-step). It operates from 8 – 35 V and can deliver up to approximately 1 A per phase without a heat sink or forced air flow (it is rated for 2 A per coil with sufficient additional cooling).  
-![A4988 Datasheet](https://www.sunrom.com/img/p/745/745_800.jpg) 
-(5) PCB Terminal 
-![PCB Terminal](https://www.google.com/url?sa=i&source=images&cd=&ved=&url=https%3A%2F%2Fwww.indiamart.com%2Fproddetail%2Fpcb-terminal-blocks-6919494455.html&psig=AOvVaw1Ut1lzd6du9q0hj9dtsJJK&ust=1548673275706749)
+(4) A4988 Stepper driver   
+Based on Allegro’s A4988 microstepping bipolar stepper motor driver. The driver features adjustable current limiting, overcurrent and overtemperature protection, and five different microstep resolutions (down to 1/16-step). It operates from 8 – 35 V and can deliver up to approximately 1 A per phase without a heat sink or forced air flow (it is rated for 2 A per coil with sufficient additional cooling). [6] 
+https://www.sunrom.com/img/p/745/745_800.jpg
+
+(5) PCB Terminal  
+In PCBs the terminal block is typically an edge connector from which signals and powers are connected to the system or another PCB in the same system.[7]
+    Uses
+    1. Power Input/Output - to/from board
+    2. Signal Input/Output - to/from board
+
+https://www.google.com/url?sa=i&source=images&cd=&ved=&url=https%3A%2F%2Fwww.indiamart.com%2Fproddetail%2Fpcb-terminal-blocks-6919494455.html&psig=AOvVaw1Ut1lzd6du9q0hj9dtsJJK&ust=1548673275706749
  
 Sub-Components  
 (1) Acrylic sheet  
@@ -76,24 +86,29 @@ Sub-Components
 
 ## Different Mechanism Used For Paper Cutting Machine
  ### By Using Geneva Mechanism
-  This mechanism needs motor,chain sprocket,roller,cutter and spring.Two rollers are mounted according to the required distance the belt is mounted on the rollers on which the paper is placed.The roller shaft is coupled with Geneva drive.The Geneva drive shaft is coupled with motor shaft hence when power is supplied to the motor ,the rollers rotate with a certain time delay according to the Geneva drive and the chain drive moves along the rollers.Motor connecting to the chain sprockets and the sprocket connecting to the Geneva mechanism.Motor has been on,so that Geneva starts roll the paper roll.One roller has fixed on to another roller connecting in Geneva wheel. Cutter is fixed to the spring .Motor shaft connect to cutter wire, motor starts rotating upon down motion there by cutting the paper this is the automatic paper cutting machine by Geneva mechanism.[3]
+  This mechanism needs motor,chain sprocket,roller,cutter and spring.Two rollers are mounted according to the required distance the belt is mounted on the rollers on which the paper is placed.The roller shaft is coupled with Geneva drive.The Geneva drive shaft is coupled with motor shaft hence when power is supplied to the motor ,the rollers rotate with a certain time delay according to the Geneva drive and the chain drive moves along the rollers.Motor connecting to the chain sprockets and the sprocket connecting to the Geneva mechanism.Motor has been on,so that Geneva starts roll the paper roll.One roller has fixed on to another roller connecting in Geneva wheel. Cutter is fixed to the spring .Motor shaft connect to cutter wire, motor starts rotating upon down motion there by cutting the paper this is the automatic paper cutting machine by Geneva mechanism.[8]
   
 https://www.kitsguru.com/image/cache/data/mechanical/LGME037/paper%20cutter-500x505.JPG  
  ## By Using Laser Mechanism 
 There are many different methods in cutting using lasers,with different tyoes used to cut different material.The laser cutting process of paper,as with most wood materials,is a therochemical decomposition process.the process used fpr paper cutting is vaporization process.when the laser beam reaches the surface of the work piece it heats up the material to its evaporation temperature and causes the material to sublimate.
-   The energy from the laser beam interacts with the paper material to break chemical bonds and thus disrupt structure of material.when cutting of material such as paper,cardboard or pulp,this degradation process has the  effect of reducing the large cellulose molecules down to their elemental constituent,which are carbon,hydrogen and oxygen.Thus ,laser cutting imply low possible health hazard that could be caused by the fumed chemical compounds or the compounds that stay on the cut surface.Laser light significantly differs from ordinary light by its unique characteristics..Laser lights has the photons of same frequency,wavelength and phase .in comparison to ordinary light,laser beams are highly directional,have high power density and better focusing characteristics. This enables the laser beam to used for material processing.[4] 
+   The energy from the laser beam interacts with the paper material to break chemical bonds and thus disrupt structure of material.when cutting of material such as paper,cardboard or pulp,this degradation process has the  effect of reducing the large cellulose molecules down to their elemental constituent,which are carbon,hydrogen and oxygen.Thus ,laser cutting imply low possible health hazard that could be caused by the fumed chemical compounds or the compounds that stay on the cut surface.Laser light significantly differs from ordinary light by its unique characteristics..Laser lights has the photons of same frequency,wavelength and phase .in comparison to ordinary light,laser beams are highly directional,have high power density and better focusing characteristics. This enables the laser beam to used for material processing.[9] 
 
 https://www.lasercuttingmachines.co.in/wp-content/uploads/2015/11/CMA1390-optimise-300x200.jpg
 ##  By Using Cam Mechanism
- The paper cutting machine also works on the principle of cam mechanism .The rotating cam is connected to the cutting tool that is placed or made to move along a guide.The project should consists of one chain drive which is connected to a cam mechanism.Driven plate is connected to the cam which conveys the paper from the paper roll.The working principle is,when we rotate the hand lever it will turn the pin which is attached to the driven plate.Driven plate is connected to the conveyor which rolls the paper and spring acted knife cuts the paper. Driven plate consists of four slots it maintains the time gap to cut the paper.[5]
+ The paper cutting machine also works on the principle of cam mechanism .The rotating cam is connected to the cutting tool that is placed or made to move along a guide.The project should consists of one chain drive which is connected to a cam mechanism.Driven plate is connected to the cam which conveys the paper from the paper roll.The working principle is,when we rotate the hand lever it will turn the pin which is attached to the driven plate.Driven plate is connected to the conveyor which rolls the paper and spring acted knife cuts the paper. Driven plate consists of four slots it maintains the time gap to cut the paper.[10]
 
 https://i.pinimg.com/originals/24/27/76/24277694494ed1b1ad98f8c68d473aa9.gif
 
 
 ## References
 [1]https://smallbusiness.chron.com/paper-cutting-machine-technology-34124.html   
-[2]https://www.machine-solution.com  
-[3]http://www.ijlera.com/vol2-iss5.html  
-[4]https://www.researchgate.net/publication/284786183_Possibilities_of_Laser_Processing_of_Paper_Materials 
-[5]http://retechprojects.com/mechpdf/production/REMF-185%20DESIGN%20AND%20FABRICATION%20OF%20PORTABLE%20PAPER%20CUTTING%20MACHINE.pdf
+[2]https://www.machine-solution.com   
+[3]https://www.arduino.cc/en/Main/ArduinoBoardMegaADK?from=Main.ArduinoBoardADK  
+[4]https://www.oled-info.com/oled-introduction  
+[5]https://reprap.org/wiki/NEMA_17_Stepper_motor  
+[6]https://www.pololu.com/product/1182  
+[7]https://www.quora.com/What-is-a-PCB-terminal-block-What-is-its-purpose  
+[8]http://www.ijlera.com/vol2-iss5.html  
+[9]https://www.researchgate.net/publication/284786183_Possibilities_of_Laser_Processing_of_Paper_Materials   
+[10]http://retechprojects.com/mechpdf/production/REMF-185%20DESIGN%20AND%20FABRICATION%20OF%20PORTABLE%20PAPER%20CUTTING%20MACHINE.pdf
  
