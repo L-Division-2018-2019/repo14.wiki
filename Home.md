@@ -49,7 +49,9 @@ https://youtu.be/UIK0TwfPOCI
 ## COMPONENTS AND SUB-COMPONENTS USED
  ### Components
 (1) Arduino Mega  
-(2) Oled Display  
+(2) Oled Display
+         OLED (Organic Light Emitting Diodes) is a flat light emitting technology, made by placing a series of organic thin films between two conductors. When electrical current is applied, a bright light is emitted. OLEDs are emissive display that do not require a backlight and so are thinner and more efficient than LCD displays (which do require a white backlight).  
+![OLED Display](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjUz9iX1Y_gAhUIFHIKHT5TD-4QjRx6BAgBEAU&url=https%3A%2F%2Fwww.makerlab-electronics.com%2Fproduct%2F1-3-i2c-oled-display%2F&psig=AOvVaw3QwOjhO9kZiSEq-_fUhXdF&ust=1548737031593750)
 (3) Nema17 stepper motor  
          A NEMA 17 stepper motor is a stepper motor with a 1.7 x 1.7 inch (43.18 x 43.18 mm) faceplate. The NEMA 17 is larger and generally heavier than for example a NEMA 14, but this also means it has more room to put a highertorque.
 The speed of the motor is controlled by the frequency of the pulses. The stepper motor is used for precise positioning with a motor, such as hard disk drives, robotics, antennas, telescopes, and some toys. Stepper motors cannot run at high speeds, but have a high holding torque.
