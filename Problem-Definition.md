@@ -17,7 +17,9 @@
 *  Paper cutter must act as a speed multiplier.
     
 * Paper cutter machine should cut the paper with required dimensions and designs.  
+  
 Problem Definition(version 1.1):
+
 
 
 
@@ -29,7 +31,8 @@ Problem Definition(version 1.1):
 * The machine should not consume more power.
 
 * The machine should not weigh more than 3kgs.  
-Problem definition(version 1.2):
+  
+  Problem definition(version 1.2):
 
 
 
