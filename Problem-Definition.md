@@ -9,7 +9,7 @@
 |6|Do you the machine to cut paper in required measurement?|Function|  
 |7|Do you want the machine to have senors?|Function|  
 |8|Do you want the machine to be movable?|Function|
-#  List Of  Objective:
+#  List Of  Objectives:
  * Paper cutting machine  must be user friendly(easy to use).
   
 * Paper  cutting machine  must be affordable.
