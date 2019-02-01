@@ -44,7 +44,7 @@ Problem Definition version (1.1):
  *  The machine is programming based.
 
  *  The machine cuts the paper according to the instructions ,given through the process of working of the machine.Which 
-  includes  entering the number of parts to be cut,type of design.   
+  includes  entering the number of parts to be cut,type of design and dimensions.   
   
     Problem Definition version (1.3):
 
