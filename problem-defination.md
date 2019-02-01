@@ -55,10 +55,11 @@ https://youtu.be/UIK0TwfPOCI
  ### Components
 (1) Arduino Mega  
          The Arduino MEGA ADK is a microcontroller board based on the ATmega2560. It has a USB host interface to connect with Android based phones, based on the MAX3421e IC. It has 54 digital input/output pins (of which 15 can be used as PWM outputs), 16 analog inputs, 4 UARTs (hardware serial ports), a 16 MHz crystal oscillator, a USB connection, a power jack, an ICSP header, and a reset button.[3]
-https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwiAoMma1o_gAhWKXisKHdTbBNwQjRx6BAgBEAU&url=https%3A%2F%2Fstore.arduino.cc%2Fusa%2Farduino-mega-2560-rev3&psig=AOvVaw3bJPaYgUJ3bN7wZF1HBF9l&ust=1548737305729396
+
 
 (2) Oled Display  
-OLED (Organic Light Emitting Diodes) is a flat light emitting technology, made by placing a series of organic thin films between two conductors. When electrical current is applied, a bright light is emitted. OLEDs are emissive display that do not require a backlight and so are thinner and more efficient than LCD displays (which do require a white backlight).[4]  
+OLED (Organic Light Emitting Diodes) is a flat light emitting technology, made by placing a series of organic thin films between two conductors. When electrical current is applied, a bright light is emitted. OLEDs are emissive display that do not require a backlight and so are thinner and more efficient than LCD displays (which do require a white backlight).[4] 
+![](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjUz9iX1Y_gAhUIFHIKHT5TD-4QjRx6BAgBEAU&url=https%3A%2F%2Fwww.makerlab-electronics.com%2Fproduct%2F1-3-i2c-oled-display%2F&psig=AOvVaw3QwOjhO9kZiSEq-_fUhXdF&ust=1548737031593750) 
 https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjUz9iX1Y_gAhUIFHIKHT5TD-4QjRx6BAgBEAU&url=https%3A%2F%2Fwww.makerlab-electronics.com%2Fproduct%2F1-3-i2c-oled-display%2F&psig=AOvVaw3QwOjhO9kZiSEq-_fUhXdF&ust=1548737031593750
 
 (3) Nema17 stepper motor  
