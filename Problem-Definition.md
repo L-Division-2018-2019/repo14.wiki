@@ -42,7 +42,7 @@
  *  The machine cuts the paper according to the instructions ,given through the process of working of the machine.Which 
   includes  entering the number of parts to be cut,type of design and dimensions.   
   
-   ##  Problem Definition version (1.3):
+   ##  Problem Definition:
 "Design a Paper Cutting Machine which is user friendly and is affordable and cuts the paper according to proper specifications. And such that the machine should cost less than 5000 rupees and should consume less power and should be easy to carry.And machine should be automatic."
 
 
