@@ -35,8 +35,14 @@ Problem definition(version 1.2):
 
 
 # List of functions:
-* The machine should be able to sense the input given.    
-PROBLEM DEFINITION:
+      
+ * The machine will be able to sense the input given.
+
+ *  The machine is programming based.
+
+ *  The machine cuts the paper according to the instructions ,given through the process of working of the machine.Which 
+  includes  entering the number of parts to be cut,type of design.   
+ PROBLEM DEFINITION:
 
 
 
