@@ -20,6 +20,6 @@ problem definition version (1.1)
 * Paper  cutter must be affordable.
   
 *  Paper cutter must act as a speed multiplier.
-  
+    
 *Paper cutter machine should cut the paper with required dimensions and designs.
 
