@@ -10,13 +10,13 @@
 |7|Do you want the machine to have senors?|Function|  
 |8|Do you want the machine to be movable?|Function|
 #  List Of  Objective:
- * Paper cutter must be user friendly(easy to use).
+ * Paper cutting machine  must be user friendly(easy to use).
   
-* Paper  cutter must be affordable.
+* Paper  cutting machine  must be affordable.
   
-*  Paper cutter must act as a speed multiplier.
+*  Paper cutting machine must act as a speed multiplier.
     
-* Paper cutter machine should cut the paper with required dimensions and designs.  
+* Paper cutting  machine should cut the paper with required dimensions and designs.  
   
 Problem Definition version (1.1):
 
