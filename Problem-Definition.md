@@ -35,5 +35,15 @@
 
 * The machine should not weigh more than 3kg.
 
+# List of functions
+
+## Problem definition version (1.3)
+
+"Design a machine which is less time consuming,excellent option for large and medium size cutting,to make it widely used in many  industries"
+
+* The machine should be able to sense the input given
+
+
+
 
 
