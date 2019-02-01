@@ -2,11 +2,11 @@
 |Sl.no|Questions|Type|       
 |-----|--------------------------|-----------------------|
 |1|Do you want the machine to be automatic or mechanical?|Objective|  
-|2|Do you the machine to be user friendly and affordable?|Objective|  
+|2|Do you want the machine to be user friendly and affordable?|Objective|  
 |3|What are the dimensions of area of the machine?|Constraint|  
 |4|What should be the weight of machine?|Constraint|  
 |5|What must be the budget of the machine?|Constraint|  
-|6|Do you the machine to cut paper in required measurement?|Function|  
+|6|Do you want the machine to cut paper in required measurement?|Function|  
 |7|Do you want the machine to have senors?|Function|  
 |8|Do you want the machine to be movable?|Function|
 
@@ -43,6 +43,7 @@
   includes  entering the number of parts to be cut,type of design and dimensions.   
   
    ##  Problem Definition version (1.3):
+          "Design a Paper Cutting Machine which is user friendly and is affordable and cuts the paper according to proper specifications. And such that the machine should cost less than 5000 rupees and should consume less power and should be easy to carry.And machine should be automatic."
 
 
 
