@@ -9,9 +9,9 @@
 |6|Do you the model to cut paper in required measurement?|Function|  
 |7|Do you want the model to have senors?|Function|  
 |8|Do you want the model to be movable?|Function|
-## List Of Design Objective
+#  List Of Design Objective
 
-problem definition version (1.1)
+## problem definition version (1.1)
   
 "Design a paper cutting machine which is affordable,cuts the paper according to specifications,and should be rigid".
  
@@ -21,5 +21,5 @@ problem definition version (1.1)
   
 *  Paper cutter must act as a speed multiplier.
     
-*Paper cutter machine should cut the paper with required dimensions and designs.
+* Paper cutter machine should cut the paper with required dimensions and designs.
 
