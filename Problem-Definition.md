@@ -11,6 +11,7 @@
 |8|Do you want the model to be movable?|Function|
 ## List Of Design Objective
 * Paper cutter must be user friendly(easy to use).
-* Paper cutter must be wireless.
 * Paper  cutter must be affordable.
+*  Paper cutter must act as a speed multiplier.
+*Paper cutter machine should cut the paper with required dimensions and designs.
 
