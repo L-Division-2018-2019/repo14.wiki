@@ -11,7 +11,7 @@
 |8|Do you want the model to be movable?|Function|
 #  List Of Design Objective
 
-## problem definition version (1.1)
+## Problem definition version (1.1)
   
 "Design a paper cutting machine which is affordable,cuts the paper according to specifications,and should be rigid".
  
@@ -28,6 +28,12 @@
 ## Problem definition version(1.2)
 
 "Design a paper cutting machine which is easy to use and carry,which should cost at a cheaper rate,should consume low power,should have specified dimension"
+
+* Paper cutting machine should not cost more than 5000 rupees.
+
+* The machine should not consume more power.
+
+* The machine should not weigh more than 3kg.
 
 
 
