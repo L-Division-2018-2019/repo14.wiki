@@ -6,32 +6,38 @@
 
 INFORMATION FROM SOURCES
 
-searching through the internet,and you tube videos,the information of some of the existing sources that was found was ,the stack paper cutters cut up to 800 sheets in 1 pass,rotary paper cutters with a quick slide from right to left are easy to use,paper perforators and scorers make elegant wedding cards,paper creaser machines make fantastic additions to any print shop,guillotine paper cutters are perfect for low volumes and many more such existing products provide the outcome of cutting the paper in desired manner .[2]
+Searching through the internet,and you tube videos,the information of some of the existing sources that was found was ,the stack paper cutters cut up to 800 sheets in 1 pass,rotary paper cutters with a quick slide from right to left are easy to use,paper perforators and scorers make elegant wedding cards,paper creaser machines make fantastic additions to any print shop,guillotine paper cutters are perfect for low volumes and many more such existing products provide the outcome of cutting the paper in desired manner .[2]
 
 
 ## EXISTING SOLUTIONS FOR THE NEED STATEMENT
 
- (1) Stack Paper Cutting Machine  
+ (1) Stack Paper Cutting Machine 
+ 
 ![](http://www.qcmcorp.com/images/8200M.jpg)
 
 
  (2) Electric Paper Cutting Machine 
+
 ![](https://images-na.ssl-images-amazon.com/images/I/41t2ZlxBjfL.jpg) 
 
 
  (3) Guilotine Paper Cutting Machine  
+
 ![](https://www.machine-solution.com/resize/Shared/images/Products/dahguil.jpg?)
 
 
  (4) Diy Arduino Paper Cutting Machine 
+
 ![](https://blog.arduino.cc/wp-content/uploads/2018/06/Screen-Shot-2018-06-15-at-2.11.21-PM.png)
 
 
  (5) Semi Electric Paper Cutting Machine  
+
 ![](http://www.adss.net/images/4315.jpg)
 
 
- (6) Rotary Paper cutting Machine  
+ (6) Rotary Paper cutting Machine 
+ 
 ![](https://i.ebayimg.com/images/i/160779027104-0-1/s-l1000.jpg)
 
 ## DIY PROJECTS
@@ -61,7 +67,8 @@ https://youtu.be/UIK0TwfPOCI
 
 
 (2) Oled Display  
-OLED (Organic Light Emitting Diodes) is a flat light emitting technology, made by placing a series of organic thin films between two conductors. When electrical current is applied, a bright light is emitted. OLEDs are emissive display that do not require a backlight and so are thinner and more efficient than LCD displays (which do require a white backlight).[4] 
+OLED (Organic Light Emitting Diodes) is a flat light emitting technology, made by placing a series of organic thin films between two conductors. When electrical current is applied, a bright light is emitted. OLEDs are emissive display that do not require a backlight and so are thinner and more efficient than LCD displays (which do require a white backlight).[4]  
+
 ![](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjUz9iX1Y_gAhUIFHIKHT5TD-4QjRx6BAgBEAU&url=https%3A%2F%2Fwww.makerlab-electronics.com%2Fproduct%2F1-3-i2c-oled-display%2F&psig=AOvVaw3QwOjhO9kZiSEq-_fUhXdF&ust=1548737031593750) 
 https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjUz9iX1Y_gAhUIFHIKHT5TD-4QjRx6BAgBEAU&url=https%3A%2F%2Fwww.makerlab-electronics.com%2Fproduct%2F1-3-i2c-oled-display%2F&psig=AOvVaw3QwOjhO9kZiSEq-_fUhXdF&ust=1548737031593750
 
@@ -84,21 +91,21 @@ https://www.google.com/url?sa=i&source=images&cd=&ved=&url=https%3A%2F%2Fwww.ind
  
 Sub-Components  
 (1) Acrylic sheet  
-https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwij5Yz_3o_gAhUUT30KHaz8Bh0QjRx6BAgBEAU&url=%2Furl%3Fsa%3Di%26rct%3Dj%26q%3D%26esrc%3Ds%26source%3Dimages%26cd%3D%26ved%3D%26url%3Dhttps%253A%252F%252Fwww.indiamart.com%252Fproddetail%252Facrylic-sheet-13729314291.html%26psig%3DAOvVaw0J4j_m69gNOAvOyFUTYnlO%26ust%3D1548739652068603&psig=AOvVaw0J4j_m69gNOAvOyFUTYnlO&ust=1548739652068603
+https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwij5Yz_3o_gAhUUT30KHaz8Bh0QjRx6BAgBEAU&url=%2Furl%3Fsa%3Di%26rct%3Dj%26q%3D%26esrc%3Ds%26source%3Dimages%26cd%3D%26ved%3D%26url%3Dhttps%253A%252F%252Fwww.indiamart.com%252Fproddetail%252Facrylic-sheet-13729314291.html%26psig%3DAOvVaw0J4j_m69gNOAvOyFUTYnlO%26ust%3D1548739652068603&psig=AOvVaw0J4j_m69gNOAvOyFUTYnlO&ust=1548739652068603  
 (2) ALU channel  
-https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjq-baz34_gAhUUTn0KHdwLA0YQjRx6BAgBEAU&url=https%3A%2F%2Fwww.edconsteel.com.au%2Fbuy-steel%2Faluminum%2Fc-section-channel%2Faluminium-0&psig=AOvVaw1BTSmxWEX5NAWaScJTTXrx&ust=1548739733188315
+https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjq-baz34_gAhUUTn0KHdwLA0YQjRx6BAgBEAU&url=https%3A%2F%2Fwww.edconsteel.com.au%2Fbuy-steel%2Faluminum%2Fc-section-channel%2Faluminium-0&psig=AOvVaw1BTSmxWEX5NAWaScJTTXrx&ust=1548739733188315  
 (3) PVC foam sheet
-https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjP05HL34_gAhVQTn0KHazjDfMQjRx6BAgBEAU&url=https%3A%2F%2Fwww.indiamart.com%2Fproddetail%2Fpvc-foam-sheet-9288558891.html&psig=AOvVaw373e3axW7UNOhHCJvQdhi2&ust=1548739820281769
+https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjP05HL34_gAhVQTn0KHazjDfMQjRx6BAgBEAU&url=https%3A%2F%2Fwww.indiamart.com%2Fproddetail%2Fpvc-foam-sheet-9288558891.html&psig=AOvVaw373e3axW7UNOhHCJvQdhi2&ust=1548739820281769  
 (4) slider  
-https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjv9p7h34_gAhWYbX0KHccLCrQQjRx6BAgBEAU&url=https%3A%2F%2Fwww.bhphotovideo.com%2Fc%2Fproduct%2F1353271-REG%2Fedelkrone_80317_sliderplus_m_long_camera.html&psig=AOvVaw3_Il2t55sGtcwq0U-IP4Pj&ust=1548739856248518
+https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjv9p7h34_gAhWYbX0KHccLCrQQjRx6BAgBEAU&url=https%3A%2F%2Fwww.bhphotovideo.com%2Fc%2Fproduct%2F1353271-REG%2Fedelkrone_80317_sliderplus_m_long_camera.html&psig=AOvVaw3_Il2t55sGtcwq0U-IP4Pj&ust=1548739856248518  
 (5) nuts
-https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjAjZr534_gAhVTeysKHdUABkQQjRx6BAgBEAU&url=https%3A%2F%2Fwww.indiamart.com%2Fproddetail%2Ftitanium-nuts-and-bolts-4295034955.html&psig=AOvVaw3IaGPkrmylYhMeT2EDWsxX&ust=1548739918589435  
+https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjAjZr534_gAhVTeysKHdUABkQQjRx6BAgBEAU&url=https%3A%2F%2Fwww.indiamart.com%2Fproddetail%2Ftitanium-nuts-and-bolts-4295034955.html&psig=AOvVaw3IaGPkrmylYhMeT2EDWsxX&ust=1548739918589435   
 (6) roller from scrap printer  
-https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjH0u2p4I_gAhUbOSsKHVekA7UQjRx6BAgBEAU&url=https%3A%2F%2Fwww.indiamart.com%2Fproddetail%2Frubber-printer-roller-18654117348.html&psig=AOvVaw1cu7nlBQkCqiDZ0HEejLsj&ust=1548739982655379
+https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjH0u2p4I_gAhUbOSsKHVekA7UQjRx6BAgBEAU&url=https%3A%2F%2Fwww.indiamart.com%2Fproddetail%2Frubber-printer-roller-18654117348.html&psig=AOvVaw1cu7nlBQkCqiDZ0HEejLsj&ust=1548739982655379  
 (7) 3D printed gear 
-https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjgyrnR4I_gAhVXfisKHVB-DNEQjRx6BAgBEAU&url=https%3A%2F%2Fall3dp.com%2F2%2F3d-printed-gears-get-the-gear-that-fits-your-needs%2F&psig=AOvVaw3xQQ86xyhdRgHO-p3wpjeN&ust=1548740069727863
+https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjgyrnR4I_gAhVXfisKHVB-DNEQjRx6BAgBEAU&url=https%3A%2F%2Fall3dp.com%2F2%2F3d-printed-gears-get-the-gear-that-fits-your-needs%2F&psig=AOvVaw3xQQ86xyhdRgHO-p3wpjeN&ust=1548740069727863  
 (8) Blade  
-https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwio0qz94I_gAhUQXisKHbBbBUcQjRx6BAgBEAU&url=https%3A%2F%2Fwww.accugrindofne.com%2Fproduct%2Fguillotine-knives%2F&psig=AOvVaw2BGjVZBfrQ2e3lT1pXfxpS&ust=1548740157992687)
+https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwio0qz94I_gAhUQXisKHbBbBUcQjRx6BAgBEAU&url=https%3A%2F%2Fwww.accugrindofne.com%2Fproduct%2Fguillotine-knives%2F&psig=AOvVaw2BGjVZBfrQ2e3lT1pXfxpS&ust=1548740157992687)  
 (9) Battery and Wires
 ![](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjfp8Kv4Y_gAhXQXisKHQhmDn4QjRx6BAgBEAU&url=http%3A%2F%2Fcertifiedalarms.com%2Fbattery-replacement%2F&psig=AOvVaw1qWyouFb8qBhgxYEI73Vly&ust=1548740244222736
 
