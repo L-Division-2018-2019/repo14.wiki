@@ -18,7 +18,7 @@
     
 * Paper cutter machine should cut the paper with required dimensions and designs.  
   
-Problem Definition(version 1.1):
+Problem Definition version (1.1):
 
 
 
@@ -32,7 +32,7 @@ Problem Definition(version 1.1):
 
 * The machine should not weigh more than 3kgs.  
   
-  Problem definition(version 1.2):
+  Problem definition version (1.2):
 
 
 
@@ -46,7 +46,7 @@ Problem Definition(version 1.1):
  *  The machine cuts the paper according to the instructions ,given through the process of working of the machine.Which 
   includes  entering the number of parts to be cut,type of design.   
   
-    PROBLEM DEFINITION:
+    Problem Definition version (1.3):
 
 
 
