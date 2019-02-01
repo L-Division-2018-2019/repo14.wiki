@@ -9,6 +9,7 @@
 |6|Do you the machine to cut paper in required measurement?|Function|  
 |7|Do you want the machine to have senors?|Function|  
 |8|Do you want the machine to be movable?|Function|
+
 #  List Of  Objectives:
  * Paper cutting machine  must be user friendly(easy to use).
   
@@ -18,12 +19,9 @@
     
 * Paper cutting  machine should cut the paper with required dimensions and designs.  
   
-Problem Definition version (1.1):
+## Problem Definition version (1.1):
 
-
-
-
-
+   "Design a paper cutting machine which is affordable and cuts the paper according to proper specifications."
 
 # List of constraints:
 * Paper cutting machine should not cost more than 5000 rupees.
@@ -32,10 +30,8 @@ Problem Definition version (1.1):
 
 * The machine should not weigh more than 3kgs.  
   
-  Problem definition version (1.2):
-
-
-
+##   Problem definition version (1.2):  
+"Design a paper cutting machine which is easy to use and carry,should cost at a cheaper rate,should consume low power and should have proper specified dimensions."
 
 # List of functions:
       
@@ -46,7 +42,7 @@ Problem Definition version (1.1):
  *  The machine cuts the paper according to the instructions ,given through the process of working of the machine.Which 
   includes  entering the number of parts to be cut,type of design and dimensions.   
   
-    Problem Definition version (1.3):
+   ##  Problem Definition version (1.3):
 
 
 
