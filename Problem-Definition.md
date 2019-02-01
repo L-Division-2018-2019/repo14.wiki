@@ -1,8 +1,16 @@
+## Requirement table from survey
 |Sl.no|Questions|Type|       
 |-----|--------------------------|-----------------------|
-|1|Do you want the model to be automatic or mechanical?|Objective|
-|2|Do you the material to be user friendly and affordable?|Objective|
-|2|What are the dimensions of area of the model?|Constraint|
-|3|What should be the weight of model?|Constraint|
-|4|What type of material to be used?|Constraint|
-|5|
+|1|Do you want the model to be automatic or mechanical?|Objective|  
+|2|Do you the material to be user friendly and affordable?|Objective|  
+|3|What are the dimensions of area of the model?|Constraint|  
+|4|What should be the weight of model?|Constraint|  
+|5|What type of material to be used?|Constraint|  
+|6|Do you the model to cut paper in required measurement?|Function|  
+|7|Do you want the model to have senors?|Function|  
+|8|Do you want the model to be movable?|Function|
+## List Of Design Objective
+* Paper cutter must be user friendly(easy to use).
+* Paper cutter must be wireless.
+* Paper  cutter must be affordable.
+
