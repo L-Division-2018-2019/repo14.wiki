@@ -9,7 +9,7 @@
 |6|Do you the machine to cut paper in required measurement?|Function|  
 |7|Do you want the machine to have senors?|Function|  
 |8|Do you want the machine to be movable?|Function|
-#  List Of Design Objective:
+#  List Of  Objective:
  * Paper cutter must be user friendly(easy to use).
   
 * Paper  cutter must be affordable.
@@ -36,13 +36,14 @@ Problem definition(version 1.2):
 
 # List of functions:
       
- * The machine will be able to sense the input given.
+ * The machine is able to sense the input given.
 
  *  The machine is programming based.
 
  *  The machine cuts the paper according to the instructions ,given through the process of working of the machine.Which 
   includes  entering the number of parts to be cut,type of design.   
- PROBLEM DEFINITION:
+  
+    PROBLEM DEFINITION:
 
 
 
