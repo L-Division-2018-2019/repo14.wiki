@@ -23,3 +23,11 @@
     
 * Paper cutter machine should cut the paper with required dimensions and designs.
 
+# List of constraints 
+
+## Problem definition version(1.2)
+
+"Design a paper cutting machine which is easy to use and carry,which should cost at a cheaper rate,should consume low power,should have specified dimension"
+
+
+
