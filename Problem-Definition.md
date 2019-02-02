@@ -7,8 +7,8 @@
 |4|What should be the weight of machine?|Constraint|  
 |5|What must be the budget of the machine?|Constraint|  
 |6|Do you want the machine to cut paper in required measurement?|Function|  
-|7|Do you want the machine to have senors?|Function|  
-|8|Do you want the machine to be movable?|Function|
+|7|Do you want sensing machine?|Function|  
+|8|Do you want movable machine?|Function|
 
 #  List Of  Objectives:
  * Paper cutting machine  must be user friendly(easy to use).
@@ -28,7 +28,9 @@
 
 * The machine should not consume more power.
 
-* The machine should not weigh more than 3kgs.  
+* The machine should not weigh more than 3kgs. 
+
+* The machine should have dimension of 15cm*10cm.
   
 ##   Problem definition version (1.2):  
 "Design a paper cutting machine which is easy to use and carry,should cost at a cheaper rate,should consume low power and should have proper specified dimensions."
