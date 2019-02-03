@@ -2,9 +2,9 @@
 
 ## INTRODUCTION
 
- Paper cutting machines revolutionized the world of scrap booking, sign making and other applications for the consumers graphic design. Instead of purchasing components such as stickers, letters, die cuts and shapes, a paper cutting machine allows us to make our own components to use on sign, scrapbooks, pictures and other application. This machine can also used for other purposes like in printing presses, in offices, industries, etc.[1]
+ Paper cutting machines revolutionized the world of scrap booking, sign making and other applications for the consumers graphic design. Instead of purchasing components such as stickers, letters, die cuts and shapes, a paper cutting machine allows us to make our own components to use on sign, scrapbooks, pictures and other application. This machine can also be used for other purposes like in printing presses, in offices, industries, etc.[1]
 
-INFORMATION FROM SOURCES
+## INFORMATION FROM SOURCES
 
 Searching through the internet,and you tube videos,the information of some of the existing sources that was found was ,the stack paper cutters cut up to 800 sheets in 1 pass,rotary paper cutters with a quick slide from right to left are easy to use,paper perforators and scorers make elegant wedding cards,paper creaser machines make fantastic additions to any print shop,guillotine paper cutters are perfect for low volumes and many more such existing products provide the outcome of cutting the paper in desired manner.[2]
 
