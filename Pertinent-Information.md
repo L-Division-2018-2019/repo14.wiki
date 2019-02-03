@@ -130,46 +130,81 @@ Sub-Components
 ## Different Mechanism Used For Paper Cutting Machine
  ### By Using Geneva Mechanism
   This mechanism needs motor,chain sprocket,roller,cutter and spring.Two rollers are mounted according to the required distance the belt is mounted on the rollers on which the paper is placed.The roller shaft is coupled with Geneva drive.The Geneva drive shaft is coupled with motor shaft hence when power is supplied to the motor ,the rollers rotate with a certain time delay according to the Geneva drive and the chain drive moves along the rollers.Motor connecting to the chain sprockets and the sprocket connecting to the Geneva mechanism.Motor has been on,so that Geneva starts roll the paper roll.One roller has fixed on to another roller connecting in Geneva wheel. Cutter is fixed to the spring .Motor shaft connect to cutter wire, motor starts rotating upon down motion there by cutting the paper this is the automatic paper cutting machine by Geneva mechanism.[28]
+
+![](https://www.kitsguru.com/image/cache/data/mechanical/LGME037/paper%20cutter-500x505.JPG )
+
   
-https://www.kitsguru.com/image/cache/data/mechanical/LGME037/paper%20cutter-500x505.JPG  
+
  ## By Using Laser Mechanism 
 There are many different methods in cutting using lasers,with different tyoes used to cut different material.The laser cutting process of paper,as with most wood materials,is a therochemical decomposition process.the process used fpr paper cutting is vaporization process.when the laser beam reaches the surface of the work piece it heats up the material to its evaporation temperature and causes the material to sublimate.
    The energy from the laser beam interacts with the paper material to break chemical bonds and thus disrupt structure of material.when cutting of material such as paper,cardboard or pulp,this degradation process has the  effect of reducing the large cellulose molecules down to their elemental constituent,which are carbon,hydrogen and oxygen.Thus ,laser cutting imply low possible health hazard that could be caused by the fumed chemical compounds or the compounds that stay on the cut surface.Laser light significantly differs from ordinary light by its unique characteristics..Laser lights has the photons of same frequency,wavelength and phase .in comparison to ordinary light,laser beams are highly directional,have high power density and better focusing characteristics. This enables the laser beam to used for material processing.[29] 
 
-https://www.lasercuttingmachines.co.in/wp-content/uploads/2015/11/CMA1390-optimise-300x200.jpg
+![](https://www.lasercuttingmachines.co.in/wp-content/uploads/2015/11/CMA1390-optimise-300x200.jpg)
+
 ##  By Using Cam Mechanism
  The paper cutting machine also works on the principle of cam mechanism .The rotating cam is connected to the cutting tool that is placed or made to move along a guide.The project should consists of one chain drive which is connected to a cam mechanism.Driven plate is connected to the cam which conveys the paper from the paper roll.The working principle is,when we rotate the hand lever it will turn the pin which is attached to the driven plate.Driven plate is connected to the conveyor which rolls the paper and spring acted knife cuts the paper. Driven plate consists of four slots it maintains the time gap to cut the paper.[30]
+
 https://i.pinimg.com/originals/24/27/76/24277694494ed1b1ad98f8c68d473aa9.gif
 
 
 ## References
 [1]https://smallbusiness.chron.com/paper-cutting-machine-technology-34124.html   
+
 [2]https://www.machine-solution.com  
+
 [3]http://www.qcmcorp.com/images/8200M.jpg  
+
 [4]https://images-na.ssl-images-amazon.com/images/I/41t2ZlxBjfL.jpg  
-[5]https://www.machine-solution.com/resize/Shared/images/Products/dahguil.jpg?  
+
+[5]https://www.machine-solution.com/resize/Shared/images/Products/dahguil.jpg? 
+ 
 [6]https://blog.arduino.cc/wp-content/uploads/2018/06/Screen-Shot-2018-06-15-at-2.11.21-PM.png
+
 [7]http://www.adss.net/images/4315.jpg  
+
 [8]https://i.ebayimg.com/images/i/160779027104-0-1/s-l1000.jpg
+
 [9]https://www.arduino.cc/en/Main/ArduinoBoardMegaADK?from=Main.ArduinoBoardADK
+
 [10]https://cdn.sparkfun.com//assets/parts/6/4/3/3/11061-01.jpg
-[11]https://www.oled-info.com/oled-introduction  
+
+[11]https://www.oled-info.com/oled-introduction
+  
 [12]https://www.makerlab-electronics.com/my_uploads/2017/07/1.3-I2C-OLED.jpg 
-[13]https://reprap.org/wiki/NEMA_17_Stepper_motor   
+
+[13]https://reprap.org/wiki/NEMA_17_Stepper_motor  
+ 
 [14]https://images-na.ssl-images-amazon.com/images/I/61n4yD2-UjL._SX679_.jpg
-[15][27]https://www.pololu.com/product/1182
+
+[15]https://www.pololu.com/product/1182
+
 [16]https://www.sunrom.com/img/p/745/745_800.jpg
+
 [17]https://www.quora.com/What-is-a-PCB-terminal-block-What-is-its-purpose
+
 [18]https://3.imimg.com/data3/VB/EN/MY-8130588/pcb-terminal-blocks-500x500.jpg
+
 [19]https://4.imimg.com/data4/TW/US/MY-1822282/acrylic-sheet-500x500.jpg 
+
 [20]https://www.metals4u.co.uk/resources/Thumb.ashx?imgFilePath=/resources/files/c14%2Ejpg 
-[21]https://3.imimg.com/data3/FC/XY/MY-4155913/pvc-foam-board-500x500.jpg [22]https://cdn.shopify.com/s/files/1/1008/8948/products/gimbal-accessories-portable-dslr-slider-main.jpg?v=1445555886
+
+[21]https://3.imimg.com/data3/FC/XY/MY-4155913/pvc-foam-board-500x500.jpg 
+
+[22]https://cdn.shopify.com/s/files/1/1008/8948/products/gimbal-accessories-portable-dslr-slider-main.jpg?v=1445555886
+
 [23]https://5.imimg.com/data5/OR/MT/MY-5456983/titanium-nuts-and-bolts-500x500.jpg
+
 [24]http://img.diytrade.com/smimg/1016283/10649485-2594915-0/nn/fd77.jpg
+
 [25]https://assets.pinshape.com/uploads/image/file/30347/container_spiral-bevel-gear-toy-set-3d-printing-30347.jpg
+
 [26]http://cadenceblades.com/img/main/_width390/983/razor-blades.png
+
 [27]https://stc.dripdepot.com/1000x1000/11585/claber-timer-replacement-battery-wires-45330.jpg
+
 [28]http://www.ijlera.com/vol2-iss5.html  
+
 [29]https://www.researchgate.net/publication/284786183_Possibilities_of_Laser_Processing_of_Paper_Materials   
+
 [30]http://retechprojects.com/mechpdf/production/REMF-185%20DESIGN%20AND%20FABRICATION%20OF%20PORTABLE%20PAPER%20CUTTING%20MACHINE.pdf
  
