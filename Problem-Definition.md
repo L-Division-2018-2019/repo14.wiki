@@ -61,10 +61,10 @@ goals|User friendly|Wireless|Affordable|Score|
  *  The machine is programming based.
 
  *  The machine cuts the paper according to the instructions ,given through the process of working of the machine which 
-  includes  entering the number of parts to be cut,type of design and dimensions.   
+  includes  entering the number of parts to be cut.   
   
    ##  Problem Definition:
-"Design a Paper Cutting Machine which cuts the paper according to the specified length and in a linear manner.It must be user friendly and affordable. The machine should cost less than 5000 rupees,weight must be less than 3kgs, must be portable and the  machine should be automatic."
+"Design a Paper Cutting Machine which cuts the paper according to the specified length and in a linear manner and is user friendly, acts as speed multiplier. The cost must not exceed 5000 rupees so that people can easily invest their money in buying the machine. It should be portable,the dimension should be 45cm*30cm,breadth of the paper must not exceed 25cm. It senses the paper and cuts linearly and it is programming based.  
 
 
 
