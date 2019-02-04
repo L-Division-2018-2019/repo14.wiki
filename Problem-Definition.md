@@ -24,7 +24,10 @@ Observation and from Lit.survey|Requirements|
   
 *  Paper cutting machine must act as a speed multiplier.
     
-* Paper cutting  machine should cut the paper with required dimensions and designs.  
+* Paper cutting  machine should cut the paper with required dimensions and designs.
+
+* Papers should be cut in a linear manner.
+  
 ## Pairwise Comparison Chart
 goals|User friendly|Wireless|Affordable|Score|
 |----|----|-----|----|----|
@@ -42,7 +45,7 @@ goals|User friendly|Wireless|Affordable|Score|
 # List of constraints:
 * Paper cutting machine should not cost more than 5000 rupees.
 
-* The machine should not consume more power.
+* The machine should be portable.
 
 * The machine should not weigh more than 3kgs. 
 
@@ -61,7 +64,7 @@ goals|User friendly|Wireless|Affordable|Score|
   includes  entering the number of parts to be cut,type of design and dimensions.   
   
    ##  Problem Definition:
-"Design a Paper Cutting Machine which is user friendly and is affordable and cuts the paper according to proper specifications. And such that the machine should cost less than 5000 rupees and should consume less power and should be easy to carry.And machine should be automatic."
+"Design a Paper Cutting Machine which cuts the paper according to the specified dimensions and in a linear manner.It must be user friendly and affordable. The machine should cost less than 5000 rupees and must be portable and the  machine should be automatic."
 
 
 
