@@ -46,7 +46,7 @@ goals|User friendly|Wireless|Affordable|Score|
 
 * The machine should not weigh more than 3kgs. 
 
-* The machine should have dimension of 15cm*10cm.
+* The machine should have dimension of 45cm*30cm.
   
 ##   Problem definition version (1.2):  
 "Design a paper cutting machine which is easy to use and carry,should cost at a cheaper rate,should consume low power and should have proper specified dimensions."
