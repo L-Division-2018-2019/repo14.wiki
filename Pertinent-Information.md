@@ -13,33 +13,39 @@ Searching through the internet,and you tube videos,the information of some of th
 
  (1) Stack Paper Cutting Machine 
  
-![](http://www.qcmcorp.com/images/8200M.jpg)  
-Fig(a) Stack paper cutting machine[3]
+![](http://www.qcmcorp.com/images/8200M.jpg)
+  
+                     Fig(1) Stack paper cutting machine[3]
 
  (2) Electric Paper Cutting Machine 
 
-![](https://images-na.ssl-images-amazon.com/images/I/41t2ZlxBjfL.jpg)   
-Fig(b) Electric paper cutting machine[4]
+![](https://images-na.ssl-images-amazon.com/images/I/41t2ZlxBjfL.jpg) 
+  
+                     Fig(2) Electric paper cutting machine[4]
 
  (3) Guillotine Paper Cutting Machine  
 
-![](https://www.machine-solution.com/resize/Shared/images/Products/dahguil.jpg?)  
-Fig(c) Guillotine paper cutting machine[5]
+![](https://www.machine-solution.com/resize/Shared/images/Products/dahguil.jpg?)
+  
+                     Fig(3) Guillotine paper cutting machine[5]
 
  (4) Diy Arduino Paper Cutting Machine 
 
 ![](https://blog.arduino.cc/wp-content/uploads/2018/06/Screen-Shot-2018-06-15-at-2.11.21-PM.png)
-    Fig(d) Diy ardunio paper cutting machine[6]
+
+                     Fig(4) Diy ardunio paper cutting machine[6]
 
  (5) Semi Electric Paper Cutting Machine  
 
-![](http://www.adss.net/images/4315.jpg)  
-Fig(e) Semi electric paper cutting machine[7]
+![](http://www.adss.net/images/4315.jpg)
+  
+                     Fig(5) Semi electric paper cutting machine[7]
 
  (6) Rotary Paper cutting Machine 
  
 ![](https://i.ebayimg.com/images/i/160779027104-0-1/s-l1000.jpg)
-    Fig(f) Rotary paper cutting machine[8]
+
+                     Fig(6) Rotary paper cutting machine[8]
 
 ## DIY PROJECTS
  
@@ -62,24 +68,28 @@ https://youtu.be/UIK0TwfPOCI
  ### Components
 (1) Arduino Mega  
          The Arduino MEGA ADK is a microcontroller board based on the ATmega2560. It has a USB host interface to connect with Android based phones, based on the MAX3421e IC. It has 54 digital input/output pins (of which 15 can be used as PWM outputs), 16 analog inputs, 4 UARTs (hardware serial ports), a 16 MHz crystal oscillator, a USB connection, a power jack, an ICSP header, and a reset button.[9]  
-![](https://cdn.sparkfun.com//assets/parts/6/4/3/3/11061-01.jpg)  
-Fig(g) Ardunio mega[10]
+![](https://cdn.sparkfun.com//assets/parts/6/4/3/3/11061-01.jpg) 
+ 
+                          Fig(7) Ardunio mega[10]
 
 (2) Oled Display  
 OLED (Organic Light Emitting Diodes) is a flat light emitting technology, made by placing a series of organic thin films between two conductors. When electrical current is applied, a bright light is emitted. OLEDs are emissive display that do not require a backlight and so are thinner and more efficient than LCD displays (which do require a white backlight).[11]  
-![](https://www.makerlab-electronics.com/my_uploads/2017/07/1.3-I2C-OLED.jpg)  
-Fig(h) Oled Display[12]
+![](https://www.makerlab-electronics.com/my_uploads/2017/07/1.3-I2C-OLED.jpg)
+  
+                         Fig(8) Oled Display[12]
 
 (3) Nema17 stepper motor  
          A NEMA 17 stepper motor is a stepper motor with a 1.7 x 1.7 inch (43.18 x 43.18 mm) faceplate. The NEMA 17 is larger and generally heavier than for example a NEMA 14, but this also means it has more room to put a highertorque.
 The speed of the motor is controlled by the frequency of the pulses. The stepper motor is used for precise positioning with a motor, such as hard disk drives, robotics, antennas, telescopes, and some toys. Stepper motors cannot run at high speeds, but have a high holding torque.[13]  
-![](https://images-na.ssl-images-amazon.com/images/I/61n4yD2-UjL._SX679_.jpg)  
-Fig(i) Stepper motor[14]
+![](https://images-na.ssl-images-amazon.com/images/I/61n4yD2-UjL._SX679_.jpg)
+  
+                               Fig(9) Stepper motor[14]
 
 (4) A4988 Stepper driver   
 Based on Allegro’s A4988 microstepping bipolar stepper motor driver. The driver features adjustable current limiting, overcurrent and overtemperature protection, and five different microstep resolutions (down to 1/16-step). It operates from 8 – 35 V and can deliver up to approximately 1 A per phase without a heat sink or forced air flow (it is rated for 2 A per coil with sufficient additional cooling). [15] 
-![](https://www.sunrom.com/img/p/745/745_800.jpg)   
-Fig(j) Stepper Driver[16]
+![](https://www.sunrom.com/img/p/745/745_800.jpg)
+   
+                              Fig(10) Stepper Driver[16]
 
 
 (5) PCB Terminal  
@@ -87,45 +97,55 @@ In PCBs the terminal block is typically an edge connector from which signals and
     Uses
     1. Power Input/Output - to/from board
     2. Signal Input/Output - to/from board
-![](https://3.imimg.com/data3/VB/EN/MY-8130588/pcb-terminal-blocks-500x500.jpg)  
-                        Fig(k) PCB terminal[18]
+![](https://3.imimg.com/data3/VB/EN/MY-8130588/pcb-terminal-blocks-500x500.jpg) 
+ 
+                           Fig(11) PCB terminal[18]
  
 Sub-Components  
 (1) Acrylic sheet  
-![Acryclic sheet](https://4.imimg.com/data4/TW/US/MY-1822282/acrylic-sheet-500x500.jpg)  
-                         Fig(l) Acrylic sheet[19]   
+![Acryclic sheet](https://4.imimg.com/data4/TW/US/MY-1822282/acrylic-sheet-500x500.jpg)
+  
+                           Fig(12) Acrylic sheet[19]   
  
 (2) ALU channel    
-![](https://www.metals4u.co.uk/resources/Thumb.ashx?imgFilePath=/resources/files/c14%2Ejpg)  
-                         Fig(m) ALU channel[20]  
+![](https://www.metals4u.co.uk/resources/Thumb.ashx?imgFilePath=/resources/files/c14%2Ejpg) 
+ 
+                           Fig(13) ALU channel[20]  
 
 (3) PVC foam sheet  
-![](https://3.imimg.com/data3/FC/XY/MY-4155913/pvc-foam-board-500x500.jpg)  
-                        Fig(n)PVC foam sheet[21]  
+![](https://3.imimg.com/data3/FC/XY/MY-4155913/pvc-foam-board-500x500.jpg)
+  
+                           Fig(14)PVC foam sheet[21]  
 
 (4) Slider    
-![](https://cdn.shopify.com/s/files/1/1008/8948/products/gimbal-accessories-portable-dslr-slider-main.jpg)  
-                        Fig(o)Slider[22]  
+![](https://cdn.shopify.com/s/files/1/1008/8948/products/gimbal-accessories-portable-dslr-slider-main.jpg)
+  
+                           Fig(15)Slider[22]  
 
 (5) Nuts and blots   
-![](https://5.imimg.com/data5/OR/MT/MY-5456983/titanium-nuts-and-bolts-500x500.jpg)  
-                        Fig(p) Nuts and bolts[23]    
+![](https://5.imimg.com/data5/OR/MT/MY-5456983/titanium-nuts-and-bolts-500x500.jpg) 
+ 
+                           Fig(16) Nuts and bolts[23]    
 
 (6) Roller from scrap printer     
-![](http://img.diytrade.com/smimg/1016283/10649485-2594915-0/nn/fd77.jpg)  
-                       Fig[q] roller[24]  
+![](http://img.diytrade.com/smimg/1016283/10649485-2594915-0/nn/fd77.jpg) 
+ 
+                            Fig[17] roller[24]  
 
 (7) 3D printed gear     
-![](https://assets.pinshape.com/uploads/image/file/30347/container_spiral-bevel-gear-toy-set-3d-printing-30347.jpg)  
-                       Fig[r] 3D printed gear[25]
+![](https://assets.pinshape.com/uploads/image/file/30347/container_spiral-bevel-gear-toy-set-3d-printing-30347.jpg) 
+ 
+                            Fig[18] 3D printed gear[25]
   
 (8) Blade      
-![](http://cadenceblades.com/img/main/_width390/983/razor-blades.png)  
-                       Fig[s] Blade[26]  
+![](http://cadenceblades.com/img/main/_width390/983/razor-blades.png)
+  
+                            Fig[19] Blade[26]  
  
 (9) Battery and Wires    
-![](https://stc.dripdepot.com/1000x1000/11585/claber-timer-replacement-battery-wires-45330.jpg)  
-                      Fig[t] Battery and Wires[27]
+![](https://stc.dripdepot.com/1000x1000/11585/claber-timer-replacement-battery-wires-45330.jpg) 
+ 
+                            Fig[20] Battery and Wires[27]
 
 ## Different Mechanism Used For Paper Cutting Machine
  ### By Using Geneva Mechanism
