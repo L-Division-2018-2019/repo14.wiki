@@ -15,7 +15,7 @@ Observation and from Lit.survey|Requirements|
 |------|------|
  1.Minimum weight of the machine|Should be around 3kgs|
  2.Cost of paper cutting machine|Between 4000-5000 rupees|
- 3.At what dimension the paper should be cut|15cm*10cm|
+ 3.Breadth of the paper that should be inserted| less than 25cm|
  
 #  List Of  Objectives:
  * Paper cutting machine  must be user friendly(easy to use).
@@ -24,7 +24,7 @@ Observation and from Lit.survey|Requirements|
   
 *  Paper cutting machine must act as a speed multiplier.
     
-* Paper cutting  machine should cut the paper with required dimensions and designs.
+* Paper cutting  machine should cut the paper with required dimensions.
 
 * Papers should be cut in a linear manner.
   
@@ -56,15 +56,15 @@ goals|User friendly|Wireless|Affordable|Score|
 
 # List of functions:
       
- * The machine is able to sense the input given.
+ * The machine is able to sense the given input.
 
  *  The machine is programming based.
 
- *  The machine cuts the paper according to the instructions ,given through the process of working of the machine.Which 
+ *  The machine cuts the paper according to the instructions ,given through the process of working of the machine which 
   includes  entering the number of parts to be cut,type of design and dimensions.   
   
    ##  Problem Definition:
-"Design a Paper Cutting Machine which cuts the paper according to the specified dimensions and in a linear manner.It must be user friendly and affordable. The machine should cost less than 5000 rupees and must be portable and the  machine should be automatic."
+"Design a Paper Cutting Machine which cuts the paper according to the specified length and in a linear manner.It must be user friendly and affordable. The machine should cost less than 5000 rupees and must be portable and the  machine should be automatic."
 
 
 
