@@ -1,14 +1,14 @@
 ## Questions and Answer Table
 |Sl.no|Questions|Type|       
 |-----|--------------------------|-----------------------|
-|1|Do you want the machine to be automatic or mechanical?|Objective|  
-|2|Do you want the machine to be user friendly and affordable?|Objective|  
-|3|What are the dimensions of area of the machine?|Constraint|  
+|1|Do you want the machine to be automatic or manual?|Objective|  
+|2|Do you want the machine to be user friendly?|Objective|  
+|3|What are the dimensions of the machine?|Constraint|  
 |4|What should be the weight of machine?|Constraint|  
 |5|What must be the budget of the machine?|Constraint|  
-|6|Do you want the machine to cut paper in required measurement?|Function|  
-|7|Do you want sensing machine?|Function|  
-|8|Do you want movable machine?|Function|
+|6|Do you want the machine to cut paper in given specification?|Function|  
+|7|Do you want any indication?|Function|  
+|8|Do you want portable machine?|Function|
 
 ## Requirements based on survey
 Observation and from Lit.survey|Requirements|
@@ -64,7 +64,7 @@ goals|User friendly|Wireless|Affordable|Score|
   includes  entering the number of parts to be cut.   
   
    ##  Problem Definition:
-"Design a Paper Cutting Machine which cuts the paper according to the specified length and in a linear manner and is user friendly, acts as speed multiplier. The cost must not exceed 5000 rupees so that people can easily invest their money in buying the machine. It should be portable,the dimension should be 45cm*30cm,breadth of the paper must not exceed 25cm. It senses the paper and cuts linearly and it is programming based.  
+"Design a Paper Cutting Machine which cuts the paper according to the given length and in a linear manner and is user friendly. The cost must not exceed 5000 rupees. It should be portable,the dimension should be 45cm*30cm it should cut an A4 size paper into given number of parts . It gives the indication when paper is inserted and it is automatic.   
 
 
 
