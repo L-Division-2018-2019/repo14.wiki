@@ -20,11 +20,9 @@ Observation and from Lit.survey|Requirements|
 #  List Of  Objectives:
  * Paper cutting machine  must be user friendly(easy to use).
   
-* Paper  cutting machine  must be affordable.
-  
-*  Paper cutting machine must act as a speed multiplier.
+*  Paper cutting machine should indicate when the paper is inserted and even after the process is completed
     
-* Paper cutting  machine should cut the paper with required dimensions.
+* Paper cutting  machine should cut the A4 size paper.
 
 * Papers should be cut in a linear manner.
   
@@ -40,7 +38,7 @@ goals|User friendly|Wireless|Affordable|Score|
 3.Wireless.
 ## Problem Definition version (1.1):
 
-   "Design a paper cutting machine which is affordable and cuts the paper according to proper specifications."
+   "Design a paper cutting machine which is user friendly and cuts the A4 size paper in a linear manner according to given specifications and it should give the indication when the paper is inserted and even when the process is completed."
 
 # List of constraints:
 * Paper cutting machine should not cost more than 5000 rupees.
@@ -52,7 +50,7 @@ goals|User friendly|Wireless|Affordable|Score|
 * The machine should have dimension of 45cm*30cm.
   
 ##   Problem definition version (1.2):  
-"Design a paper cutting machine which is portable,should cost at a cheaper rate and should cut at specified dimensions."
+"Design a paper cutting machine which is portable and should not cost more than 5000 rupees should cut the A4 size sheets.The machine should not weigh more than 3kgs.
 
 # List of functions:
       
@@ -64,7 +62,7 @@ goals|User friendly|Wireless|Affordable|Score|
   includes  entering the number of parts to be cut.   
   
    ##  Problem Definition:
-"Design a Paper Cutting Machine which cuts the paper according to the given length and in a linear manner and is user friendly. The cost must not exceed 5000 rupees. It should be portable,the dimension should be 45cm*30cm it should cut an A4 size paper into given number of parts . It gives the indication when paper is inserted and it is automatic.   
+"Design a Paper Cutting Machine which cuts the paper according to the given length and in a linear manner and is user friendly. The cost must not exceed 5000 rupees. It should be portable,the dimension of the machine should be 45cm*30cm it should cut an A4 size paper into given number of parts . It gives the indication when paper is inserted and even after the process is completed.   
 
 
 
