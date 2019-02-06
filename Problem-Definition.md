@@ -50,7 +50,7 @@ goals|User friendly|Wireless|Affordable|Score|
 * The machine should have dimension of 45cm*30cm.
   
 ##   Problem definition version (1.2):  
-"Design a paper cutting machine which is portable and should not cost more than 5000 rupees should cut the A4 size sheets.The machine should not weigh more than 3kgs.
+"Design a paper cutting machine which is portable and should not cost more than 5000 rupees should cut the A4 size sheets.The machine should not weigh more than 3kgs,the dimension of the machine should be 45cm*30cm.
 
 # List of functions:
       
