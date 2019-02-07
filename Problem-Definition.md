@@ -62,7 +62,7 @@ goals|User friendly|Wireless|Affordable|Score|
   includes  entering the number of parts to be cut.   
   
    ##  Problem Definition:
-"Design a Paper Cutting Machine which cuts the paper according to the given length and in a linear manner and is user friendly. The cost must not exceed 5000 rupees. It should be portable,the dimension of the machine should be 45cm*30cm it should cut an A4 size paper into given number of parts . It gives the indication when paper is inserted and even after the process is completed.   
+"Design a Paper Cutting Machine which cuts the paper according to the given length in a linear manner and is user friendly. The cost must not exceed 5000 rupees. It should be portable,the machine should not weigh more than 3kgs. It should cut an A4 size paper into given number of parts . It gives the indication when paper is inserted and even after the process is completed.   
 
 
 
