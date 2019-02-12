@@ -7,3 +7,4 @@
 |4. Accept user input| Push button|Voice|Toggle|
 |5. Indication| LCD display(visual) | LED display(light) | Beep sound|
 |6. Shape of the paper cutting machine|Square|Rectangle|Cuboidal|
+
