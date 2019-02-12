@@ -27,7 +27,7 @@ Observation and from Lit.survey|Requirements|
 * Papers should be cut in a linear manner.
   
 ## Pairwise Comparison Chart
-goals|User friendly|Wireless|Affordable|Score|
+|goals|User friendly|Wireless|Affordable|Score|
 |----|----|-----|----|----|
  User friendly|0|1|1|2|
  Wireless|0|0|0|0|
@@ -48,6 +48,7 @@ goals|User friendly|Wireless|Affordable|Score|
 * The machine should not weigh more than 3kgs. 
 
 * The machine should have dimension of 45cm*30cm.
+* The machine should cut one A4 size sheet at a time.
   
 ##   Problem definition version (1.2):  
 "Design a paper cutting machine which is portable and should not cost more than 5000 rupees and cuts only the A4 size sheets.The machine should not weigh more than 3kgs,the dimension of the machine should be 45cm*30cm.
