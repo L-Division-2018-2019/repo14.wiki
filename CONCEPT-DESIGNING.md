@@ -1,3 +1,5 @@
+
+
 ![](https://user-images.githubusercontent.com/46925674/52702338-f0efd380-2fa1-11e9-9976-181d3664523e.PNG)
 
 
@@ -57,3 +59,11 @@ Design 3:
 
 ![](https://user-images.githubusercontent.com/46925674/52705879-fcdf9380-2fa9-11e9-827b-840f705b467a.PNG)
 
+Design 4:
+1. IR sensor.
+2. Rollers.
+3. Power with automated clamp.
+4. Push button.
+5. LED Display.
+
+![](https://user-images.githubusercontent.com/46929415/52720653-07138900-2fce-11e9-9649-15fe73c8a52c.jpg)
