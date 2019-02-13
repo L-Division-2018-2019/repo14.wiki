@@ -61,9 +61,9 @@ Design 3:
 
 Design 4:
 1. IR sensor.
-2. Rollers.
-3. Power with automated clamp.
+2. Chain.
+3. Hand lever.
 4. Push button.
-5. LED Display.
+5. Visual Display.
 
 ![](https://user-images.githubusercontent.com/46929415/52720653-07138900-2fce-11e9-9649-15fe73c8a52c.jpg)
