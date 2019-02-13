@@ -28,3 +28,7 @@
 |4. Accept user input| Push button|Voice|Toggle|Wireless|
 |5. Indication| Visual display | LED display(light) | Beep sound|
 
+
+
+![](https://user-images.githubusercontent.com/46925674/52705436-e4bb4480-2fa8-11e9-910b-309b67c93f86.PNG)
+
