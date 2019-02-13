@@ -35,6 +35,11 @@ Design 1:
 ![](https://user-images.githubusercontent.com/46925674/52705436-e4bb4480-2fa8-11e9-910b-309b67c93f86.PNG)
 
 Design 2:
+1. Object sensor.
+2. Rollers.
+3. Continuous trimmer.
+4. Push button.
+5. Light. 
 
 ![](https://user-images.githubusercontent.com/46925674/52705598-4d0a2600-2fa9-11e9-9f8f-44cc69099f8a.PNG)
 
