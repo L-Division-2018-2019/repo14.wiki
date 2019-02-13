@@ -10,7 +10,7 @@
 
 (4)If the A4 size paper is detected,then accept the user input.
 
-(5)Cutting the paper,according to the given specifications.
+(5)Cut the paper,according to the given specifications.
 
 
 ![](https://user-images.githubusercontent.com/46925674/52703513-812f1800-2fa4-11e9-990d-3b33af695677.PNG)
@@ -28,15 +28,17 @@
 |4. Accept user input| Push button|Voice|Toggle|Wireless|
 |5. Indication| Visual display | LED display(light) | Beep sound|
 
+## Design Concepts
 
+Design 1:
 
 ![](https://user-images.githubusercontent.com/46925674/52705436-e4bb4480-2fa8-11e9-910b-309b67c93f86.PNG)
 
-
+Design 2:
 
 ![](https://user-images.githubusercontent.com/46925674/52705598-4d0a2600-2fa9-11e9-9f8f-44cc69099f8a.PNG)
 
-
+Design 3:
 
 ![](https://user-images.githubusercontent.com/46925674/52705879-fcdf9380-2fa9-11e9-827b-840f705b467a.PNG)
 
