@@ -30,7 +30,12 @@
 
 ## Design Concepts
 
-Design 1:
+Design 1: 
+1. I R Sensor.
+2. Roller.
+3. Power with automated clamp.
+4. Push button.
+5. LED Display.
 
 ![](https://user-images.githubusercontent.com/46925674/52705436-e4bb4480-2fa8-11e9-910b-309b67c93f86.PNG)
 
