@@ -38,7 +38,12 @@ Design 2:
 
 ![](https://user-images.githubusercontent.com/46925674/52705598-4d0a2600-2fa9-11e9-9f8f-44cc69099f8a.PNG)
 
-Design 3:
+Design 3:  
+1. IR sensor.  
+2. Slider.  
+3. Power with automated clamp.  
+4. Wireless.    
+5. Beep sound.
 
 ![](https://user-images.githubusercontent.com/46925674/52705879-fcdf9380-2fa9-11e9-827b-840f705b467a.PNG)
 
