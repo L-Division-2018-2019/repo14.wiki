@@ -16,6 +16,5 @@
 |2. Feeding the paper | Rollers | Sliders |Belt|
 |3. Cutting the paper| Sharp blade|Knife|Laser light|Scissors |
 |4. Accept user input| Push button|Voice|Toggle|
-|5. Indication| LCD display(visual) | LED display(light) | Beep sound|
-|6. Shape of the paper cutting machine|Square|Rectangle|Cuboidal|
+|5. Indication| Visual display | LED display(light) | Beep sound|
 
