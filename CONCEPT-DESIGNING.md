@@ -12,9 +12,9 @@
 ## Morphological Chart
 |Functions | Mean 1| Mean 2| Mean 3| Mean 4|
 |-----|-----|------|----|----|
-|1. Sensor|IR sensor| Object sensor | LDR photo sensor |
+|1. Check for the availability of paper |IR sensor| Object sensor | LDR photo sensor |
 |2. Feeding the paper | Rollers | Sliders |Belt|
-|3. Cutting the paper| Sharp blade|Knife|Laser light|Scissors |
-|4. Accept user input| Push button|Voice|Toggle|
+|3. Cutting the paper|Power with automated clamp |Continous trimmer|Laser light| hand lever|
+|4. Accept user input| Push button|Voice|Toggle|Wireless|
 |5. Indication| Visual display | LED display(light) | Beep sound|
 
