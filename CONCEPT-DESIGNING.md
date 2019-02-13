@@ -1,3 +1,6 @@
+![](https://user-images.githubusercontent.com/46925674/52702338-f0efd380-2fa1-11e9-9976-181d3664523e.PNG)
+
+
 ## List of Functions
 (1)Check for the availability of the paper.
 
@@ -8,6 +11,13 @@
 (4)If the A4 size paper is detected,then accept the user input.
 
 (5)Cutting the paper,according to the given specifications.
+
+
+![](https://user-images.githubusercontent.com/46925674/52703513-812f1800-2fa4-11e9-990d-3b33af695677.PNG)
+
+
+
+![](https://user-images.githubusercontent.com/46925674/52703669-e5ea7280-2fa4-11e9-8007-36e612e9ca47.PNG)
 
 ## Morphological Chart
 |Functions | Mean 1| Mean 2| Mean 3| Mean 4|
