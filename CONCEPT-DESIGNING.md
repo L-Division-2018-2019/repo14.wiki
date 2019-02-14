@@ -26,7 +26,7 @@
 |-----|-----|------|----|----|
 |1. Check for the availability of paper |IR sensor| Object sensor | LDR photo sensor |
 |2. Feeding the paper | Rollers | Sliders |Belt|Chain|
-|3. Cutting the paper|Power with automated clamp |Continous trimmer|Laser light| hand lever|
+|3. Cutting the paper|Power with automated clamp |Continous trimmer|Laser light| Double lever|
 |4. Accept user input| Push button|Voice|Toggle|Wireless|
 |5. Indication| Visual display | LED display(light) | Beep sound|
 
@@ -62,7 +62,7 @@ Design 3:
 Design 4:
 1. IR sensor.
 2. Chain.
-3. Hand lever.
+3. Double lever.
 4. Push button.
 5. Visual Display.
 
