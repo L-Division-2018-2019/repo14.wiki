@@ -53,7 +53,7 @@ Design 2:
 Design 3:  
 1. IR sensor.  
 2. Slider.  
-3. Power with automated clamp.  
+3. Laser light.  
 4. Wireless.    
 5. Beep sound.
 
