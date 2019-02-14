@@ -6,13 +6,15 @@
 ## List of Functions
 (1)Check for the availability of the paper.
 
-(2)Validate the dimensions given.
+(2)Enter the dimensions.
 
-(3)If it is not an A4  size paper,do not accept the further input.
+(3)Accept the dimensions.
 
-(4)If the A4 size paper is detected,then accept the user input.
+(4)Validate the dimensions given.
 
-(5)Cut the paper,according to the given specifications.
+(5)If the A4 size paper is detected,then accept the user input.
+
+(6)Cut the paper,according to the given specifications.
 
 
 ![](https://user-images.githubusercontent.com/46925674/52703513-812f1800-2fa4-11e9-990d-3b33af695677.PNG)
@@ -20,6 +22,10 @@
 
 
 ![](https://user-images.githubusercontent.com/46963990/52764215-141f8f00-3045-11e9-8543-f12f58432bee.PNG)
+
+
+
+## Morphological Chart
 
 
 
