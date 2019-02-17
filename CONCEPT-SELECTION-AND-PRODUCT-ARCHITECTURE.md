@@ -56,6 +56,9 @@
 |Use of standard parts| 7|
 |Cost| -5|
 
+# Selected Design:
+The Design Selected is Design Idea 1.
+
 
 
 
