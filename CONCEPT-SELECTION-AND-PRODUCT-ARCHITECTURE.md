@@ -46,6 +46,14 @@
 
 ![](https://user-images.githubusercontent.com/46925674/52915311-54f2fe80-32f8-11e9-9814-d29195e1b1f0.PNG)
 
+## Identified  Sub Systems List.
+|**Sl.no**|**sub System name**|
+|---------|----------|
+|1|Availability of paper checking system|
+|2|Material and data accepting system|
+|3|Movement of the paper|
+|4|cutting of the paper,system| 
+
 
 
  
