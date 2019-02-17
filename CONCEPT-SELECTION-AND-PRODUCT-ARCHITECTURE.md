@@ -20,6 +20,23 @@
 |-Score||0|24|40|27|
 |Total||0|-10|-33|-11|
 # Justification of PUGH Chart
+## Design idea 1:
+|Objectives|Score|Justification|
+|----------|---------|-----------|
+|Safety|Datum|
+|Easy to use|Datum|
+|Portability|Datum|
+|Use of standard parts|Datum|
+|Cost|Datum|
+
+## Design idea 2:
+|Objectives|Score|Justification|
+|--------|-----------|---------------|
+|Safety|
+|Easy to use|Datum|
+|Portability|Datum|
+|Use of standard parts|Datum|
+|Cost|Datum|
 
 
 
