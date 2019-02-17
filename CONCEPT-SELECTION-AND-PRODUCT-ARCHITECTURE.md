@@ -32,11 +32,29 @@
 ## Design idea 2:
 |Objectives|Score|Justification|
 |--------|-----------|---------------|
-|Safety|
-|Easy to use|Datum|
-|Portability|Datum|
-|Use of standard parts|Datum|
-|Cost|Datum|
+|Safety|-9|
+|Easy to use|-8|
+|Portability| 5|
+|Use of standard parts|-7|
+|Cost| 9|
+
+## Design idea 3:
+|Objectives|Score|Justification|
+|--------|-----------|---------------|
+|Safety|-18|
+|Easy to use| -8|
+|Portability| -5|
+|Use of standard parts|  7|
+|Cost| -9|
+
+## Design idea 4:
+|Objectives|Score|Justification|
+|--------|-----------|---------------|
+|Safety|  9|
+|Easy to use| -8|
+|Portability|-10|
+|Use of standard parts| 7|
+|Cost| -5|
 
 
 
