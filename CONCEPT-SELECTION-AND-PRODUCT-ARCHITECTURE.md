@@ -41,8 +41,8 @@
 ## Design idea 3:
 |Objectives|Score|Justification|
 |--------|-----------|---------------|
-|Safety|-18|Since laser is harmful than Arduino|
-|Easy to use| -8|
+|Safety|-18|Since laser should be handled more carefully than datum|
+|Easy to use| -8| Laser light is not that easy to handle|
 |Portability| -5|It is wireless|
 |Use of standard parts|  7|Since laser light is used to cut the paper there is no need to replace|
 |Cost| -9|Cost is more compared to datum|
@@ -94,25 +94,44 @@ The Design Selected is Design Idea 1.
 
 # System Interaction Table
 
-   ## Sub System 1
-|   |Sub System 2| Sub System 3| Sub System 3|
+   ## Paper availability checking system
+|   |Material and data accepting system | Movement of the paper| Paper cutting system|
 |-----|-----|-----|-----|
-|Energy Interaction|   |    |     |
-|Data Interaction|     |    |     |
-|Material Interaction|   |   |    |
-|Spatial Interaction||||
+|Energy Interaction| No  |  No  |  Yes   |
+|Data Interaction|   Yes  |  No  |  No   |
+|Material Interaction| Yes  | Yes  | No   |
+|Spatial Interaction|No | No| No|
 
-Explanation: 
  
-  ##  Sub System 2
-|   | Sub system 1| Sub System 2| Sub System 3|
+  ##  Material and data accepting system
+|   | Paper availability checking system| Movement of the paper| Paper cutting system|
 |----|----|-----|----|
-|Energy Interaction| | | | 
-|Data Interaction||||
-|Material Interaction||||
-|Spatial Interaction||||
+|Energy Interaction| No | No  | No  | 
+|Data Interaction| No | Yes | Yes |
+|Material Interaction| Yes | Yes| Yes|
+|Spatial Interaction| No| No| No|
 
-Explanation:
+
+##  Movement of the paper
+|   | Paper availability checking system| Material and data accepting system | Paper cutting system|
+|----|----|-----|----|
+|Energy Interaction| No  | No  |  Yes | 
+|Data Interaction| Yes | No | Yes |
+|Material Interaction| Yes | No| Yes|
+|Spatial Interaction| No| No| No|
+
+
+##  Paper cutting system
+|   | Paper availability checking system| Material and data accepting system | Movement of the paper|
+|----|----|-----|----|
+|Energy Interaction| Yes|  No | Yes | 
+|Data Interaction| No|Yes  | Yes |
+|Material Interaction| No | Yes| Yes|
+|Spatial Interaction| No| No| No|
+
+  
+
+
 
 
 
