@@ -90,7 +90,15 @@ The Design Selected is Design Idea 1.
 |1|Availability of paper checking system|
 |2|Material and data accepting system|
 |3|Movement of the paper|
-|4|cutting of the paper,system| 
+|4|cutting of the paper,system|
+
+
+## Component hierarchy.
+
+![](https://user-images.githubusercontent.com/46925674/52935525-a98d8c80-337f-11e9-81e8-150d9111c44a.PNG)
+
+
+ 
 
 # System Interaction Table
 
