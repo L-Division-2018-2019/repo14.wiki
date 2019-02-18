@@ -41,7 +41,7 @@
 ## Design idea 3:
 |Objectives|Score|Justification|
 |--------|-----------|---------------|
-|Safety|-18|
+|Safety|-18|Since laser is harmful than Arduino|
 |Easy to use| -8|
 |Portability| -5|
 |Use of standard parts|  7|
