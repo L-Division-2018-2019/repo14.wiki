@@ -14,11 +14,11 @@
 |Safety|9|Datum| -| --| +|
 |Easy to use|8| Datum| -| -| -|
 |Portability|5| Datum| +| -| --|
-|Use of standard parts|7| Datum| -| +| +|
+|Use of standard parts|7| Datum|0| +| +|
 |Cost|9| Datum| +| -| -|
 |+Score||0|14|7|16| 
-|-Score||0|24|40|27|
-|Total||0|-10|-33|-11|
+|-Score||0|17|40|27|
+|Total||0|-3|-33|-11|
 # Justification of PUGH Chart
 ## Design idea 1:
 |Objectives|Score|Justification|
@@ -35,7 +35,7 @@
 |Safety|-9|It uses trimmer and need to be handled carefully|
 |Easy to use|-8|Paper should be placed manually|
 |Portability| 5|It is movable since the paper feeding stand is not used|
-|Use of standard parts|-7|
+|Use of standard parts|0|It is same as datum|
 |Cost| 9|More feasible than datum|
 
 ## Design idea 3:
@@ -43,18 +43,18 @@
 |--------|-----------|---------------|
 |Safety|-18|Since laser is harmful than Arduino|
 |Easy to use| -8|
-|Portability| -5|
-|Use of standard parts|  7|
-|Cost| -9|
+|Portability| -5|It is wireless|
+|Use of standard parts|  7|Since laser light is used to cut the paper there is no need to replace|
+|Cost| -9|Cost is more compared to datum|
 
 ## Design idea 4:
 |Objectives|Score|Justification|
 |--------|-----------|---------------|
-|Safety|  9|
-|Easy to use| -8|
-|Portability|-10|
-|Use of standard parts| 7|
-|Cost| -5|
+|Safety|  9|No electricity is required|
+|Easy to use| -8|It is handled manually|
+|Portability|-10|It is not moveable because parts are heavy|
+|Use of standard parts| 7|Parts are easily available|
+|Cost| -5|It costs more than datum|
 
 # Selected Design:
 The Design Selected is Design Idea 1.
