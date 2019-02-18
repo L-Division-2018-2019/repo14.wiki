@@ -23,20 +23,20 @@
 ## Design idea 1:
 |Objectives|Score|Justification|
 |----------|---------|-----------|
-|Safety|Datum|
-|Easy to use|Datum|
-|Portability|Datum|
-|Use of standard parts|Datum|
-|Cost|Datum|
+|Safety|Datum|All parts are enclosed in well structured body|
+|Easy to use|Datum|It is automated and gear systemed|
+|Portability|Datum|It is movable|
+|Use of standard parts|Datum| The Arduino and motor are easily available|
+|Cost|Datum|It is feasible| 
 
 ## Design idea 2:
 |Objectives|Score|Justification|
 |--------|-----------|---------------|
-|Safety|-9|
-|Easy to use|-8|
-|Portability| 5|
+|Safety|-9|It uses trimmer and need to be handled carefully|
+|Easy to use|-8|Paper should be placed manually|
+|Portability| 5|It is movable since the paper feeding stand is not used|
 |Use of standard parts|-7|
-|Cost| 9|
+|Cost| 9|More feasible than datum|
 
 ## Design idea 3:
 |Objectives|Score|Justification|
