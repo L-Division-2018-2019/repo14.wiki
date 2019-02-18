@@ -92,6 +92,28 @@ The Design Selected is Design Idea 1.
 |3|Movement of the paper|
 |4|cutting of the paper,system| 
 
+# System Interaction Table
+
+   ## Sub System 1
+|   |Sub System 2| Sub System 3| Sub System 3|
+|-----|-----|-----|-----|
+|Energy Interaction|   |    |     |
+|Data Interaction|     |    |     |
+|Material Interaction|   |   |    |
+|Spatial Interaction||||
+
+Explanation: 
+ 
+  ##  Sub System 2
+|   | Sub system 1| Sub System 2| Sub System 3|
+|Energy Interaction| | | | 
+|Data Interaction||||
+|Material Interaction||||
+|Spatial Interaction||||
+
+Explanation:
+
+
 
 
  
