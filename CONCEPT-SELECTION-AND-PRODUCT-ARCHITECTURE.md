@@ -106,6 +106,7 @@ Explanation:
  
   ##  Sub System 2
 |   | Sub system 1| Sub System 2| Sub System 3|
+|----|----|-----|----|
 |Energy Interaction| | | | 
 |Data Interaction||||
 |Material Interaction||||
