@@ -13,6 +13,8 @@
 ## 3D Modelling
 
 ## Circuit Diagram
+![sub2](https://user-images.githubusercontent.com/46962841/56469426-4c818600-6457-11e9-8348-0b907c686d46.PNG)
+
 
 # FINAL SYSTEM
 
