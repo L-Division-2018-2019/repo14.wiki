@@ -1,5 +1,6 @@
 # SUB SYSTEM 1
 ## Flow Chart
+![f1](https://user-images.githubusercontent.com/46962841/56470450-e7805d00-6463-11e9-9eb9-d3aedf39951a.PNG)
 
 ## 3D Modelling
 
