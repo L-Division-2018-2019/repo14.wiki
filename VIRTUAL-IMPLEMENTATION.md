@@ -13,7 +13,7 @@
 
 ## Circuit Diagram
 
-FINAL SYSTEM
+# FINAL SYSTEM
 
 ## Final Flowchart
 
