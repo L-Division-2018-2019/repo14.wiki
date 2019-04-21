@@ -1,3 +1,23 @@
-# CIRCUIT DIAGRAM
+# SUB SYSTEM 1
+## Flow Chart
 
-![](https://user-images.githubusercontent.com/46962841/54080820-a0f4fa00-431e-11e9-8525-618a59167c09.PNG)
+## 3D Modelling
+
+## Circuit Diagram
+
+
+# SUB SYSTEM 2
+## Flow Chart
+
+## 3D Modelling
+
+## Circuit Diagram
+
+FINAL SYSTEM
+
+## Final Flowchart
+
+## Final 3D Modelling
+
+## Final Circuit
+
