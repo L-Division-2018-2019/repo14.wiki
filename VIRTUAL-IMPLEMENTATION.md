@@ -2,7 +2,6 @@
 ## Flow Chart
 ![f11](https://user-images.githubusercontent.com/46962841/56472080-d8a3a580-6477-11e9-8a03-55743c232f99.PNG)
 
-
 ## 3D Modelling
 
 ## Circuit Diagram
@@ -11,6 +10,8 @@
 
 # SUB SYSTEM 2
 ## Flow Chart
+![movementofpaperflowchart](https://user-images.githubusercontent.com/46925674/56634606-31458f00-6680-11e9-92f9-1f99a0a0dbc7.PNG)
+
 
 ## 3D Modelling
 
