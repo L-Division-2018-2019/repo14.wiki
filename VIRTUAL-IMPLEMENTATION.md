@@ -15,6 +15,11 @@
 
 ## 3D Modelling
 
+#SUB SYSTEM 3
+## Flow Chart
+![cutting](https://user-images.githubusercontent.com/46925674/56634976-82a24e00-6681-11e9-8006-a9c0fc3ba6ae.PNG)
+
+
 ## Circuit Diagram
 ![sub2](https://user-images.githubusercontent.com/46962841/56469426-4c818600-6457-11e9-8348-0b907c686d46.PNG)
 
