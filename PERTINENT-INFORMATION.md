@@ -78,12 +78,14 @@ LED Display (light-emitting diode display) is a screen display technology that u
               
                        Fig.8 LED Display[12]
 
-(3) Nema17 stepper motor  
-         A NEMA 17 stepper motor is a stepper motor with a 1.7 x 1.7 inch (43.18 x 43.18 mm) faceplate. The NEMA 17 is larger and generally heavier than for example a NEMA 14, but this also means it has more room to put a highertorque.
-The speed of the motor is controlled by the frequency of the pulses. The stepper motor is used for precise positioning with a motor, such as hard disk drives, robotics, antennas, telescopes, and some toys. Stepper motors cannot run at high speeds, but have a high holding torque.[13]  
-![](https://images-na.ssl-images-amazon.com/images/I/61n4yD2-UjL._SX679_.jpg)
-  
-                               Fig. 9 Stepper motor[14]
+(3) DC motor  
+Motor is a device which transforms the electrical energy into mechanical energy. The working principle of the motor is the interaction between the magnetic field and the current to produce a force within the motor which helps the motor to do work.
+The motor principle is basically based on Faraday's Law, which states that, it is the conservation of electrical and mechanical energy.
+DC motor is one type of motor that uses the DC current to convert electrical energy into mechanical energy.
+When the electric current passes through a coil in a magnetic field, a magnetic force will be generated, which produces a torque in the DC motor.[13]
+![](https://aws.robu.in/wp-content/uploads/2015/10/robu-1.jpg)
+        
+                               Fig. 9 DC motor[14]
 
 (4) A4988 Stepper driver   
 Based on Allegro’s A4988 microstepping bipolar stepper motor driver. The driver features adjustable current limiting, overcurrent and overtemperature protection, and five different microstep resolutions (down to 1/16-step). It operates from 8 – 35 V and can deliver up to approximately 1 A per phase without a heat sink or forced air flow (it is rated for 2 A per coil with sufficient additional cooling). [15] 
@@ -192,9 +194,9 @@ https://i.pinimg.com/originals/24/27/76/24277694494ed1b1ad98f8c68d473aa9.gif
   
 [12]https://images-na.ssl-images-amazon.com/images/I/61LfBK-nbQL._SX466_.jpg 
 
-[13]https://reprap.org/wiki/NEMA_17_Stepper_motor  
- 
-[14]https://images-na.ssl-images-amazon.com/images/I/61n4yD2-UjL._SX679_.jpg
+[13]https://en.wikipedia.org/wiki/DC_motor
+
+[14]https://aws.robu.in/wp-content/uploads/2015/10/robu-1.jpg
 
 [15]https://www.pololu.com/product/1182
 
