@@ -4,18 +4,11 @@
 
 
 ## List of Functions
-(1)Check for the availability of the paper.
-
-(2)Enter the dimensions.
-
-(3)Accept the dimensions.
-
-(4)Validate the dimensions given.
-
-(5)If the A4 size paper is detected,then accept the user input.
-
-(6)Cut the paper,according to the given specifications.
-
+## (1) Insertion of paper .
+## (2) Check for the availability of the paper.  
+## (3) The A4 size paper is detected.  
+## (4) Rollers start rotating.    
+## (5)Slider moves and cuts the paper.  
 
 ![](https://user-images.githubusercontent.com/46925674/52703513-812f1800-2fa4-11e9-990d-3b33af695677.PNG)
 
@@ -39,8 +32,7 @@ Design 1:
 1. I R Sensor.
 2. Roller.
 3. Power with automated clamp.
-4. Push button.
-5. LED Display.
+4. LED Display.
 
 ![](https://user-images.githubusercontent.com/46925674/52705436-e4bb4480-2fa8-11e9-910b-309b67c93f86.PNG)
 
