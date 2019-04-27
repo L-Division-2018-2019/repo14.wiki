@@ -87,11 +87,11 @@ When the electric current passes through a coil in a magnetic field, a magnetic 
         
                                Fig. 9 DC motor[14]
 
-(4) A4988 Stepper driver   
-Based on Allegro’s A4988 microstepping bipolar stepper motor driver. The driver features adjustable current limiting, overcurrent and overtemperature protection, and five different microstep resolutions (down to 1/16-step). It operates from 8 – 35 V and can deliver up to approximately 1 A per phase without a heat sink or forced air flow (it is rated for 2 A per coil with sufficient additional cooling). [15] 
-![](https://www.sunrom.com/img/p/745/745_800.jpg)
+(4) DC Motor relay 
+The relay is the device that open or closes the contacts to cause the operation of the other electric control. It detects the intolerable or undesirable condition with an assigned area and gives the commands to the circuit breaker to disconnect the affected area. Thus protects the system from damage.It works on the principle of an electromagnetic attraction. When the circuit of the relay senses the fault current, it energises the electromagnetic field which produces the temporary magnetic field.[15] 
+![](https://cdn.instructables.com/FLJ/BSNC/I9UDIRNF/FLJBSNCI9UDIRNF.LARGE.jpg)
    
-                              Fig. 10 Stepper Driver[16]
+                              Fig. 10 DC Motor[16]
 
 
 (5) PCB Terminal  
@@ -198,9 +198,9 @@ https://i.pinimg.com/originals/24/27/76/24277694494ed1b1ad98f8c68d473aa9.gif
 
 [14]https://aws.robu.in/wp-content/uploads/2015/10/robu-1.jpg
 
-[15]https://www.pololu.com/product/1182
+[15]https://en.wikipedia.org/wiki/Relay
 
-[16]https://www.sunrom.com/img/p/745/745_800.jpg
+[16]https://cdn.instructables.com/FLJ/BSNC/I9UDIRNF/FLJBSNCI9UDIRNF.LARGE.jpg
 
 [17]https://www.quora.com/What-is-a-PCB-terminal-block-What-is-its-purpose
 
