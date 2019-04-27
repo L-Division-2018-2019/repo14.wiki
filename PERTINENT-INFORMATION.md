@@ -70,13 +70,12 @@ https://youtu.be/UIK0TwfPOCI
          The Arduino MEGA ADK is a microcontroller board based on the ATmega2560. It has a USB host interface to connect with Android based phones, based on the MAX3421e IC. It has 54 digital input/output pins (of which 15 can be used as PWM outputs), 16 analog inputs, 4 UARTs (hardware serial ports), a 16 MHz crystal oscillator, a USB connection, a power jack, an ICSP header, and a reset button.[9]  
 ![](https://cdn.sparkfun.com//assets/parts/6/4/3/3/11061-01.jpg) 
  
-                          Fig. 7 Ardunio mega[10]
+                          Fig. 7 Ardunio Mega[10]
 
-(2) Oled Display  
-OLED (Organic Light Emitting Diodes) is a flat light emitting technology, made by placing a series of organic thin films between two conductors. When electrical current is applied, a bright light is emitted. OLEDs are emissive display that do not require a backlight and so are thinner and more efficient than LCD displays (which do require a white backlight).[11]  
-![](https://www.makerlab-electronics.com/my_uploads/2017/07/1.3-I2C-OLED.jpg)
-  
-                         Fig. 8 Oled Display[12]
+(2) Led Display 
+LED Display (light-emitting diode display) is a screen display technology that uses a panel of LEDs as the light source. Currently, a large number of electronic devices, both small and large, use LED display as a screen and as an interaction medium between the user and the system. Modern electronic devices such as mobile phones, TVs, tablets, computer monitors, laptops screens, etc., use a LED display to display their output.  
+![](https://images-na.ssl-images-amazon.com/images/I/61LfBK-nbQL._SX466_.jpg)
+                       Fig.8 LED Display
 
 (3) Nema17 stepper motor  
          A NEMA 17 stepper motor is a stepper motor with a 1.7 x 1.7 inch (43.18 x 43.18 mm) faceplate. The NEMA 17 is larger and generally heavier than for example a NEMA 14, but this also means it has more room to put a highertorque.
