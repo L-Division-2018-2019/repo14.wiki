@@ -187,9 +187,9 @@ https://i.pinimg.com/originals/24/27/76/24277694494ed1b1ad98f8c68d473aa9.gif
 
 [10]https://cdn.sparkfun.com//assets/parts/6/4/3/3/11061-01.jpg
 
-[11]https://www.oled-info.com/oled-introduction
+[11]https://en.wikipedia.org/wiki/LED_display
   
-[12]https://www.makerlab-electronics.com/my_uploads/2017/07/1.3-I2C-OLED.jpg 
+[12]https://images-na.ssl-images-amazon.com/images/I/61LfBK-nbQL._SX466_.jpg 
 
 [13]https://reprap.org/wiki/NEMA_17_Stepper_motor  
  
