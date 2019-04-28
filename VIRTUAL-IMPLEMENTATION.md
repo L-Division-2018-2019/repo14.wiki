@@ -15,19 +15,24 @@
 
 ## 3D Modelling
 
-#SUB SYSTEM 3
+# SUB SYSTEM 3
 ## Flow Chart
 ![cutting](https://user-images.githubusercontent.com/46925674/56634976-82a24e00-6681-11e9-8006-a9c0fc3ba6ae.PNG)
 
+## 3D Modelling
 
 ## Circuit Diagram
 ![sub2](https://user-images.githubusercontent.com/46962841/56469426-4c818600-6457-11e9-8348-0b907c686d46.PNG)
 
-
+#  VIRTUAL INTEGRATION
 # FINAL SYSTEM
 
 ## Final Flowchart
 ![final1](https://user-images.githubusercontent.com/46925674/56859902-a5e53a00-69ae-11e9-94dd-640b7c1c949d.PNG)
+
+
+
+
 
 ## Final 3D Modelling
 
