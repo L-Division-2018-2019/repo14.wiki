@@ -15,14 +15,17 @@ A motor was fixed to the roller which cause movement of the paper.The roller was
 ![03f14262-673e-4d6f-8b8c-8fe1d06183f9](https://user-images.githubusercontent.com/46929415/56864255-ee681c00-69dd-11e9-952f-b80212fc4ae4.jpg)
 
 ## Testing phase
+
+
+
 ### Name of the subsystem
 * Cutting of the paper.
 ### Fabrication Plan.
 Two rods are taken of the length 25cm each.At their end c-shaped clamp is placed and  pulleys are placed and one of the pulley is attached with dc motor shaft.Then there is a clamp made by acrylic sheet and also blade is fixed to it and this clamp slides to an other end with the help of belt drive which is connected by the pulleys.
 
 ### Interaction aspects details.
-* Data Intraction: The paper pieces are cut according to constant length given in program.
-* Material Intraction: The paper pieces of 4cm length should be cut.
+* Data Interaction: When roller stops rotating the motor which is connected pulley of the belt drive starts rotating and the clamp to which blade is connected starts moving cutting of the paper takes place. 
+* Material Interaction: The paper from the roller moves towards the slider.
 ### Program
 
 ### Built in subsystem
