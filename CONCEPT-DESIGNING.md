@@ -1,14 +1,14 @@
 
 
-![](https://user-images.githubusercontent.com/46925674/52702338-f0efd380-2fa1-11e9-9976-181d3664523e.PNG)
+#_CONCEPTUAL DESIGN_
 
 
 ## List of Functions
-## (1) Insertion of paper .
-## (2) Check for the availability of the paper.  
-## (3) The A4 size paper is detected.  
-## (4) Rollers start rotating.    
-## (5)Slider moves and cuts the paper.  
+ (1) Insertion of paper .
+ (2) Check for the availability of the paper.  
+ (3) The A4 size paper is detected.  
+ (4) Rollers start rotating.    
+ (5)Slider moves and cuts the paper.  
 
 ![funtree](https://user-images.githubusercontent.com/46962841/56865669-32631d00-69ee-11e9-9ec5-b469a56362c6.PNG)
 
