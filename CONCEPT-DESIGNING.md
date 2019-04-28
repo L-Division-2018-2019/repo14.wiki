@@ -40,17 +40,15 @@ Design 2:
 1. Object sensor.
 2. Rollers.
 3. Continuous trimmer.
-4. Push button.
-5. Light. 
+4. Light. 
 
 ![](https://user-images.githubusercontent.com/46925674/52705598-4d0a2600-2fa9-11e9-9f8f-44cc69099f8a.PNG)
 
 Design 3:  
 1. IR sensor.  
 2. Slider.  
-3. Laser light.  
-4. Wireless.    
-5. Beep sound.
+3. Laser light.      
+4. Beep sound.
 
 ![](https://user-images.githubusercontent.com/46925674/52705879-fcdf9380-2fa9-11e9-827b-840f705b467a.PNG)
 
@@ -58,7 +56,6 @@ Design 4:
 1. IR sensor.
 2. Chain.
 3. Double lever.
-4. Push button.
-5. Visual Display.
+4. Visual Display.
 
 ![](https://user-images.githubusercontent.com/46929415/52720653-07138900-2fce-11e9-9649-15fe73c8a52c.jpg)
