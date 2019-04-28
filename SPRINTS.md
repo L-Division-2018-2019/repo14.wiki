@@ -23,7 +23,8 @@ A motor was fixed to the roller which cause movement of the paper.The roller was
 
 ### Program
 
-###Built in subsystem
+### Built in subsystem
+![f669cc25-73ed-459f-af1d-76c2ec130a25](https://user-images.githubusercontent.com/46929415/56864469-2a03e580-69e0-11e9-8ad8-9f7eb9953ba4.jpg)
 
 
 
