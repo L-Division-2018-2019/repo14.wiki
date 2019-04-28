@@ -18,9 +18,11 @@ A motor was fixed to the roller which cause movement of the paper.The roller was
 ### Name of the subsystem
 * Cutting of the paper.
 ### Fabrication Plan.
+Two rods are taken of the length 25cm each.At their end c-shaped clamp is placed and  pulleys are placed and one of the pulley is attached with dc motor shaft.Then there is a clamp made by acrylic sheet and also blade is fixed to it and this clamp slides to an other end with the help of belt drive which is connected by the pulleys.
 
 ### Interaction aspects details.
-
+Data Intraction: The paper pieces are cut according to constant length given in program.
+Material Intraction: The paper pieces of 4cm length should be cut.
 ### Program
 
 ### Built in subsystem
