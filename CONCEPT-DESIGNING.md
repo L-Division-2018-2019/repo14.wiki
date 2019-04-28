@@ -1,14 +1,14 @@
 
 
-#_CONCEPTUAL DESIGN_
+# _CONCEPTUAL DESIGN_
 
 
 ## List of Functions
- (1) Insertion of paper .
- (2) Check for the availability of the paper.  
- (3) The A4 size paper is detected.  
- (4) Rollers start rotating.    
- (5)Slider moves and cuts the paper.  
+### (1) Insertion of paper .
+### (2) Check for the availability of the paper.  
+### (3) The A4 size paper is detected.  
+### (4) Rollers start rotating.    
+### (5)Slider moves and cuts the paper.  
 
 ![funtree](https://user-images.githubusercontent.com/46962841/56865669-32631d00-69ee-11e9-9ec5-b469a56362c6.PNG)
 
@@ -32,7 +32,7 @@ Design 1:
 1. I R Sensor.
 2. Roller.
 3. Power with automated clamp.
-4. LED Display.
+4. LED Blink.
 
 ![](https://user-images.githubusercontent.com/46925674/52705436-e4bb4480-2fa8-11e9-910b-309b67c93f86.PNG)
 
