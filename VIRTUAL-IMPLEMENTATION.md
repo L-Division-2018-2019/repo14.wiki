@@ -25,6 +25,9 @@
 ![subb2](https://user-images.githubusercontent.com/46962841/56864949-0479da80-69e6-11e9-8c42-5c21320ac1b2.PNG)
 
 ## Bill of materials
+![bom2](https://user-images.githubusercontent.com/46929415/56866002-29744a80-69f2-11e9-901c-18474a962256.PNG)
+
+
 
 
 # SUB SYSTEM 3
@@ -38,6 +41,7 @@
 ![sub2](https://user-images.githubusercontent.com/46962841/56469426-4c818600-6457-11e9-8348-0b907c686d46.PNG)
 
 ## Bill of materials
+![bom3](https://user-images.githubusercontent.com/46929415/56866004-3002c200-69f2-11e9-92b1-e87b01ae11c3.PNG)
 
 #  VIRTUAL INTEGRATION
 # FINAL SYSTEM
@@ -57,5 +61,6 @@
 
 
 ### Bill of materials 
+![bom](https://user-images.githubusercontent.com/46929415/56866009-385afd00-69f2-11e9-8ddb-80f0828c0165.PNG)
 
 
