@@ -11,7 +11,7 @@ A motor was fixed to the roller which cause movement of the paper.The roller was
 ### Program
 
 
-###Built in subsystem
+### Built in subsystem
 ![03f14262-673e-4d6f-8b8c-8fe1d06183f9](https://user-images.githubusercontent.com/46929415/56864255-ee681c00-69dd-11e9-952f-b80212fc4ae4.jpg)
 
 ## Testing phase
