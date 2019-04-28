@@ -9,6 +9,7 @@
 ![sub1](https://user-images.githubusercontent.com/46962841/56469407-19d78d80-6457-11e9-9e8d-fb0346626ddc.PNG)
 
 ## Bill of materials
+![bom1](https://user-images.githubusercontent.com/46929415/56865983-e2865500-69f1-11e9-9927-9986a059fec0.PNG)
 
 
 # SUB SYSTEM 2
