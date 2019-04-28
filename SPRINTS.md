@@ -6,8 +6,8 @@
 We made a hole of rectangular shape on the foam sheet to fix IR sensor ,so that IR sensor could detect the  paper.
 A motor was fixed to the roller which cause movement of the paper.The roller was placed on the holders.
 ### Interaction aspect details.
-*Data interaction: When the IR sensor detects the paper the motor runs and the roller rotates.
-*Material interaction:The paper which was detected by the IR sensor move towards the slider with the help of the roller.
+* Data interaction: When the IR sensor detects the paper the motor runs and the roller rotates.
+* Material interaction:The paper which was detected by the IR sensor move towards the slider with the help of the roller.
 ### Program
 
 
@@ -16,7 +16,7 @@ A motor was fixed to the roller which cause movement of the paper.The roller was
 
 ## Testing phase
 ### Name of the subsystem
-*Cutting of the paper.
+* Cutting of the paper.
 ### Fabrication Plan.
 
 ### Interaction aspects details.
