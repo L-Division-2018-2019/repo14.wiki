@@ -88,9 +88,8 @@ The Design Selected is Design Idea 1.
 |**Sl.no**|**sub System name**|
 |---------|----------|
 |1|Availability of paper checking system|
-|2|Material and data accepting system|
-|3|Movement of the paper|
-|4|cutting of the paper,system|
+|2|Movement of the paper|
+|3|Cutting of the paper|
 
 
 ## Component hierarchy.
@@ -103,39 +102,28 @@ The Design Selected is Design Idea 1.
 # System Interaction Table
 
    ## Paper availability checking system
-|   |Material and data accepting system | Movement of the paper| Paper cutting system|
-|-----|-----|-----|-----|
-|Energy Interaction| No  |  No  |  Yes   |
-|Data Interaction|   Yes  |  No  |  No   |
-|Material Interaction| Yes  | Yes  | No   |
-|Spatial Interaction|No | No| No|
+|   | Movement of the paper| Paper cutting system|
+|-----|-----|-----|
+|Energy Interaction|No  |  Yes   |
+|Material Interaction|Yes  | No   |
+|Spatial Interaction|No| No|
 
- 
-  ##  Material and data accepting system
-|   | Paper availability checking system| Movement of the paper| Paper cutting system|
-|----|----|-----|----|
-|Energy Interaction| No | No  | No  | 
-|Data Interaction| No | Yes | Yes |
-|Material Interaction| Yes | Yes| Yes|
-|Spatial Interaction| No| No| No|
 
 
 ##  Movement of the paper
-|   | Paper availability checking system| Material and data accepting system | Paper cutting system|
-|----|----|-----|----|
-|Energy Interaction| No  | No  |  Yes | 
-|Data Interaction| Yes | No | Yes |
-|Material Interaction| Yes | No| Yes|
-|Spatial Interaction| No| No| No|
+|   | Paper availability checking system|Paper cutting system|
+|----|----|----|
+|Energy Interaction| No  | Yes | 
+|Material Interaction| Yes | Yes|
+|Spatial Interaction| No| No|
 
 
 ##  Paper cutting system
-|   | Paper availability checking system| Material and data accepting system | Movement of the paper|
-|----|----|-----|----|
-|Energy Interaction| Yes|  No | Yes | 
-|Data Interaction| No|Yes  | Yes |
-|Material Interaction| No | Yes| Yes|
-|Spatial Interaction| No| No| No|
+|   | Paper availability checking system| Movement of the paper|
+|----|-----|----|
+|Energy Interaction| Yes| Yes | 
+|Material Interaction| No | Yes|
+|Spatial Interaction| No|No|
 
   
 
