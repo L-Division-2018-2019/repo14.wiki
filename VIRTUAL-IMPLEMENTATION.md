@@ -43,6 +43,7 @@
 
 
 ## Final 3D Modelling
+![slidder](https://user-images.githubusercontent.com/46963990/56865254-70117700-69e9-11e9-88a2-dd27451e9d2c.PNG)
 
 ## Final Circuit
 ![cirfinal](https://user-images.githubusercontent.com/46962841/56864844-eb245e80-69e4-11e9-979b-c7174b1e1fb2.PNG)
