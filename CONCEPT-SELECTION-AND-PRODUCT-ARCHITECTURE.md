@@ -59,7 +59,7 @@
 # Selected Design:
 The Design Selected is Design Idea 1:
 
-
+![selected design](https://user-images.githubusercontent.com/46962841/56866168-e2875480-69f3-11e9-9102-498e1c958019.PNG)
 
 
 ## Identified  Sub Systems List.
