@@ -72,11 +72,14 @@ https://youtu.be/UIK0TwfPOCI
          
                            Fig. 7 Ardunio Mega[10]
 
-(2) LCD Display   
-LCD Display (liquid crystal display) is a screen display technology that uses a panel of LCDs as the light source. Currently, a large number of electronic devices, both small and large, use LCD display as a screen and as an interaction medium between the user and the system. Modern electronic devices such as mobile phones, TVs, tablets, computer monitors, laptops screens, etc., use a LCD display to display their output.[11]  
-![](https://images-na.ssl-images-amazon.com/images/I/61LfBK-nbQL._SX466_.jpg)
+(2) LED Blink 
+LEDs make great indicator lights. They use very little electricity and they pretty much last forever.
+The most common of all LEDs a 5mm red LED. 5Mm refers to the diameter of the LED and as well as 5mm, other common sizes are 3mm and the large fun 10mm LEDs.
+
+ LED cannot be directly connected to a battery or voltage source. Firstly, because the LED has a positive and a negative lead and will not light if they are the wrong way around and secondly, an LED must be used with a resistor to limit or 'choke' the amount of current flowing through the LED - otherwise the LED could burn out![11]  
+![](https://cdn-learn.adafruit.com/assets/assets/000/002/167/large1024/learn_arduino_led_labelled.jpg?1396780101)
               
-                       Fig.8 LCD Display[12]
+                       Fig.8 LED Blink[12]
 
 (3) DC motor  
 Motor is a device which transforms the electrical energy into mechanical energy. The working principle of the motor is the interaction between the magnetic field and the current to produce a force within the motor which helps the motor to do work.
@@ -135,10 +138,10 @@ Sub-Components
   
                             Fig. 19 Blade[24]  
  
-(9) Battery and Wires    
-![](https://stc.dripdepot.com/1000x1000/11585/claber-timer-replacement-battery-wires-45330.jpg) 
+(9) Wires    
+![](https://images-na.ssl-images-amazon.com/images/I/816-FhWxCnL._SX425_.jpg) 
  
-                            Fig. 20 Battery and Wires[25]
+                            Fig. 20 Wires[25]
 
 ## Different Mechanism Used For Paper Cutting Machine
  ### By Using Geneva Mechanism
@@ -181,9 +184,9 @@ https://i.pinimg.com/originals/24/27/76/24277694494ed1b1ad98f8c68d473aa9.gif
 
 [10]https://cdn.sparkfun.com//assets/parts/6/4/3/3/11061-01.jpg
 
-[11]https://en.wikipedia.org/wiki/LED_display
+[11]https://learn.adafruit.com/adafruit-arduino-lesson-2-leds/leds
   
-[12]https://images-na.ssl-images-amazon.com/images/I/61LfBK-nbQL._SX466_.jpg 
+[12]https://learn.adafruit.com/adafruit-arduino-lesson-2-leds/leds
 
 [13]https://en.wikipedia.org/wiki/DC_motor
 
@@ -209,7 +212,7 @@ https://i.pinimg.com/originals/24/27/76/24277694494ed1b1ad98f8c68d473aa9.gif
 
 [24]http://cadenceblades.com/img/main/_width390/983/razor-blades.png
 
-[25]https://stc.dripdepot.com/1000x1000/11585/claber-timer-replacement-battery-wires-45330.jpg
+[25]https://images-na.ssl-images-amazon.com/images/I/816-FhWxCnL._SX425_.jpg
 
 [26]http://www.ijlera.com/vol2-iss5.html  
 
