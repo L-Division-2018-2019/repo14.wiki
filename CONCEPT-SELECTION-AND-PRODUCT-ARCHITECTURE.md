@@ -72,10 +72,8 @@ The Design Selected is Design Idea 1:
 
 ## Component hierarchy.
 
+![comp](https://user-images.githubusercontent.com/46962841/56866509-b66dd280-69f7-11e9-8be7-0d52f45feda8.PNG)
 
-
-
- 
 
 # System Interaction Table
 
