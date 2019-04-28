@@ -15,6 +15,9 @@
 
 
 ## 3D Modelling
+![rollers](https://user-images.githubusercontent.com/46963990/56865216-1315c100-69e9-11e9-900e-de9a83927b59.PNG)
+
+
 ## Circuit Diagram
 ![subb2](https://user-images.githubusercontent.com/46962841/56864949-0479da80-69e6-11e9-8c42-5c21320ac1b2.PNG)
 
