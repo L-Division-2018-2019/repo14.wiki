@@ -8,6 +8,8 @@
 ## Circuit Diagram
 ![sub1](https://user-images.githubusercontent.com/46962841/56469407-19d78d80-6457-11e9-9e8d-fb0346626ddc.PNG)
 
+## Bill of materials
+
 
 # SUB SYSTEM 2
 ## Flow Chart
@@ -21,6 +23,8 @@
 ## Circuit Diagram
 ![subb2](https://user-images.githubusercontent.com/46962841/56864949-0479da80-69e6-11e9-8c42-5c21320ac1b2.PNG)
 
+## Bill of materials
+
 
 # SUB SYSTEM 3
 ## Flow Chart
@@ -31,6 +35,8 @@
 
 ## Circuit Diagram
 ![sub2](https://user-images.githubusercontent.com/46962841/56469426-4c818600-6457-11e9-8348-0b907c686d46.PNG)
+
+## Bill of materials
 
 #  VIRTUAL INTEGRATION
 # FINAL SYSTEM
@@ -50,5 +56,5 @@
 
 
 ### Bill of materials 
-![f134a45c-b222-471a-88ce-1c77cef17852](https://user-images.githubusercontent.com/46929415/56864579-b06cf700-69e1-11e9-9e1f-d994f7d57675.jpg)
+
 
