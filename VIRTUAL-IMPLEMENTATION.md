@@ -15,6 +15,7 @@
 
 ## 3D Modelling
 ## Circuit Diagram
+![subb2](https://user-images.githubusercontent.com/46962841/56864949-0479da80-69e6-11e9-8c42-5c21320ac1b2.PNG)
 
 
 # SUB SYSTEM 3
