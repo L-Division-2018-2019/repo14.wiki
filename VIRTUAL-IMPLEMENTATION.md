@@ -27,6 +27,7 @@
 ![cutting](https://user-images.githubusercontent.com/46925674/56634976-82a24e00-6681-11e9-8006-a9c0fc3ba6ae.PNG)
 
 ## 3D Modelling
+![slidder](https://user-images.githubusercontent.com/46963990/56865254-70117700-69e9-11e9-88a2-dd27451e9d2c.PNG)
 
 ## Circuit Diagram
 ![sub2](https://user-images.githubusercontent.com/46962841/56469426-4c818600-6457-11e9-8348-0b907c686d46.PNG)
