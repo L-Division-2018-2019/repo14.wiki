@@ -39,4 +39,5 @@
 ## Final Circuit
 ![final](https://user-images.githubusercontent.com/46962841/56469432-6fac3580-6457-11e9-9164-f9a75de1aa0f.PNG)
 ### Bill of materials 
+![f134a45c-b222-471a-88ce-1c77cef17852](https://user-images.githubusercontent.com/46929415/56864579-b06cf700-69e1-11e9-9e1f-d994f7d57675.jpg)
 
