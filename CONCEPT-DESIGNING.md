@@ -10,7 +10,7 @@
 ## (4) Rollers start rotating.    
 ## (5)Slider moves and cuts the paper.  
 
-![](https://user-images.githubusercontent.com/46925674/52703513-812f1800-2fa4-11e9-990d-3b33af695677.PNG)
+![funtree](https://user-images.githubusercontent.com/46962841/56865669-32631d00-69ee-11e9-9ec5-b469a56362c6.PNG)
 
 
 
