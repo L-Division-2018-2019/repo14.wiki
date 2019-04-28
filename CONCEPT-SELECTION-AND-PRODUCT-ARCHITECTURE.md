@@ -57,32 +57,10 @@
 |Cost| -5|It costs more than datum|
 
 # Selected Design:
-The Design Selected is Design Idea 1.
+The Design Selected is Design Idea 1:
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-![](https://user-images.githubusercontent.com/46925674/52915311-54f2fe80-32f8-11e9-9814-d29195e1b1f0.PNG)
 
 ## Identified  Sub Systems List.
 |**Sl.no**|**sub System name**|
