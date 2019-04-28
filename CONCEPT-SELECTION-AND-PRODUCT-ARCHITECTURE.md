@@ -72,7 +72,7 @@ The Design Selected is Design Idea 1:
 
 ## Component hierarchy.
 
-![](https://user-images.githubusercontent.com/46925674/52935525-a98d8c80-337f-11e9-81e8-150d9111c44a.PNG)
+
 
 
  
