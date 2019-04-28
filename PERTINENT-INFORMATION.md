@@ -72,11 +72,11 @@ https://youtu.be/UIK0TwfPOCI
          
                            Fig. 7 Ardunio Mega[10]
 
-(2) Led Display   
-LED Display (light-emitting diode display) is a screen display technology that uses a panel of LEDs as the light source. Currently, a large number of electronic devices, both small and large, use LED display as a screen and as an interaction medium between the user and the system. Modern electronic devices such as mobile phones, TVs, tablets, computer monitors, laptops screens, etc., use a LED display to display their output.[11]  
+(2) LCD Display   
+LCD Display (liquid crystal display) is a screen display technology that uses a panel of LCDs as the light source. Currently, a large number of electronic devices, both small and large, use LCD display as a screen and as an interaction medium between the user and the system. Modern electronic devices such as mobile phones, TVs, tablets, computer monitors, laptops screens, etc., use a LCD display to display their output.[11]  
 ![](https://images-na.ssl-images-amazon.com/images/I/61LfBK-nbQL._SX466_.jpg)
               
-                       Fig.8 LED Display[12]
+                       Fig.8 LCD Display[12]
 
 (3) DC motor  
 Motor is a device which transforms the electrical energy into mechanical energy. The working principle of the motor is the interaction between the magnetic field and the current to produce a force within the motor which helps the motor to do work.
