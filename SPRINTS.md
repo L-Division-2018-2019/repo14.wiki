@@ -1,9 +1,30 @@
 # Sprint 1
 ## Building phase
 ### Name of the subsystem
-* Checking the availability of the paper.
+* Checking the availability of the paper and movement of the paper.
 ### Fabrication Plan.
-The foam sheet was cut into an rectangular shape of exactly of IR sensor dimension ,so that IR sensor could detect the  paper.
+We made a hole of rectangular shape on the foam sheet to fix IR sensor ,so that IR sensor could detect the  paper.
+A motor was fixed to the roller which cause movement of the paper.The roller was placed on the holders.
 ### Interaction aspect details.
+*Data interaction: When the IR sensor detects the paper the motor runs and the roller rotates.
+*Material interaction:The paper which was detected by the IR sensor move towards the slider with the help of the roller.
+### Program
+
+
+###Built in subsystem
+![03f14262-673e-4d6f-8b8c-8fe1d06183f9](https://user-images.githubusercontent.com/46929415/56864255-ee681c00-69dd-11e9-952f-b80212fc4ae4.jpg)
+
+## Testing phase
+### Name of the subsystem
+*Cutting of the paper.
+### Fabrication Plan.
+
+### Interaction aspects details.
+
+### Program
+
+###Built in subsystem
+
+
 
 
