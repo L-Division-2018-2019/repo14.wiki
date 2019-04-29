@@ -3,9 +3,9 @@
 ![f11](https://user-images.githubusercontent.com/46962841/56472080-d8a3a580-6477-11e9-8a03-55743c232f99.PNG)
 
 ## 3D Modelling
-![base1](https://user-images.githubusercontent.com/46963990/56865193-cfbb5280-69e8-11e9-8180-87bea2a59c4b.PNG)
-
+![Capture5](https://user-images.githubusercontent.com/46963990/56887813-2af45000-6a90-11e9-9248-8f3b6270140f.PNG)
 ## Circuit Diagram
+
 ![Capture1](https://user-images.githubusercontent.com/46963990/56886987-eb2c6900-6a8d-11e9-9d5b-9a8e72d5f15a.PNG)
 ## Bill of materials
 ![bom1](https://user-images.githubusercontent.com/46929415/56865983-e2865500-69f1-11e9-9927-9986a059fec0.PNG)
