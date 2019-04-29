@@ -88,6 +88,9 @@ void loop()
 ![03f14262-673e-4d6f-8b8c-8fe1d06183f9](https://user-images.githubusercontent.com/46929415/56864255-ee681c00-69dd-11e9-952f-b80212fc4ae4.jpg)
 
 ## Testing phase
+### Functionality test report
+When IR sensor detects the paper the roller starts rotating which cause the movement of the paper.
+The paper reaches the slider.
 
 
 
@@ -216,6 +219,10 @@ void loop()
 ### Built in subsystem
 ![f669cc25-73ed-459f-af1d-76c2ec130a25](https://user-images.githubusercontent.com/46929415/56864469-2a03e580-69e0-11e9-8ad8-9f7eb9953ba4.jpg)
 
+
+## Testing phase
+### Functionality test report
+When paper reaches the slider the blade attached to the clamp moves,with the movement of the clamp hence,the blade cuts the paper of particular length.
 
 
 
