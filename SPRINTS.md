@@ -85,8 +85,7 @@ void loop()
 
 
 ### Built in subsystem
-![03f14262-673e-4d6f-8b8c-8fe1d06183f9](https://user-images.githubusercontent.com/46929415/56864255-ee681c00-69dd-11e9-952f-b80212fc4ae4.jpg)
-
+![Capture8](https://user-images.githubusercontent.com/46963990/56888845-a951f180-6a92-11e9-82c0-7d6a48d831a5.PNG)
 ## Testing phase
 ### Functionality test report
 When IR sensor detects the paper the roller starts rotating which cause the movement of the paper.
