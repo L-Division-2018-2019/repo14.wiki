@@ -216,8 +216,7 @@ void loop()
 
 
 ### Built in subsystem
-![f669cc25-73ed-459f-af1d-76c2ec130a25](https://user-images.githubusercontent.com/46929415/56864469-2a03e580-69e0-11e9-8ad8-9f7eb9953ba4.jpg)
-
+![Capture9](https://user-images.githubusercontent.com/46963990/56889201-65abb780-6a93-11e9-8acd-c5bca32fca64.PNG)
 
 ## Testing phase
 ### Functionality test report
