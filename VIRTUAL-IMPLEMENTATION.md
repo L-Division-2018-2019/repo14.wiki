@@ -34,8 +34,7 @@
 ![cutting](https://user-images.githubusercontent.com/46925674/56634976-82a24e00-6681-11e9-8006-a9c0fc3ba6ae.PNG)
 
 ## 3D Modelling
-![slidder](https://user-images.githubusercontent.com/46963990/56865254-70117700-69e9-11e9-88a2-dd27451e9d2c.PNG)
-
+![Capture7](https://user-images.githubusercontent.com/46963990/56888471-ac98ad80-6a91-11e9-8685-75b551bb3d72.PNG)
 ## Circuit Diagram
 ![Capture](https://user-images.githubusercontent.com/46963990/56886652-12366b00-6a8d-11e9-88a6-d1d6c8c2ecb2.PNG)
 
@@ -54,7 +53,7 @@
 
 
 ## Final 3D Modelling
-![slidder](https://user-images.githubusercontent.com/46963990/56865254-70117700-69e9-11e9-88a2-dd27451e9d2c.PNG)
+![Capture7](https://user-images.githubusercontent.com/46963990/56888471-ac98ad80-6a91-11e9-8685-75b551bb3d72.PNG)
 
 ## Final Circuit
 ![Capture4](https://user-images.githubusercontent.com/46963990/56887437-4579f980-6a8f-11e9-8922-050280c3536e.PNG)
