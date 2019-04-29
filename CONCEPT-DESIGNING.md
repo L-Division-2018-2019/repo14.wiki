@@ -23,7 +23,7 @@
 
 
 
-![](https://user-images.githubusercontent.com/46925674/52764871-bd678480-3047-11e9-884e-6b488bf3295f.PNG)
+![morphologicalfinal](https://user-images.githubusercontent.com/46925674/56879635-41da7880-6a77-11e9-8433-a2aca84b15cb.PNG)
 
 
 
