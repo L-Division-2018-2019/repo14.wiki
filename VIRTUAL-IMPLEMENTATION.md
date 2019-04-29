@@ -22,7 +22,8 @@
 
 
 ## Circuit Diagram
-![subb2](https://user-images.githubusercontent.com/46962841/56864949-0479da80-69e6-11e9-8c42-5c21320ac1b2.PNG)
+![Capture](https://user-images.githubusercontent.com/46963990/56886652-12366b00-6a8d-11e9-88a6-d1d6c8c2ecb2.PNG)
+
 
 ## Bill of materials
 ![bom2](https://user-images.githubusercontent.com/46929415/56866002-29744a80-69f2-11e9-901c-18474a962256.PNG)
@@ -38,7 +39,8 @@
 ![slidder](https://user-images.githubusercontent.com/46963990/56865254-70117700-69e9-11e9-88a2-dd27451e9d2c.PNG)
 
 ## Circuit Diagram
-![sub2](https://user-images.githubusercontent.com/46962841/56469426-4c818600-6457-11e9-8348-0b907c686d46.PNG)
+![Capture](https://user-images.githubusercontent.com/46963990/56886652-12366b00-6a8d-11e9-88a6-d1d6c8c2ecb2.PNG)
+
 
 ## Bill of materials
 ![bom3](https://user-images.githubusercontent.com/46929415/56866004-3002c200-69f2-11e9-92b1-e87b01ae11c3.PNG)
