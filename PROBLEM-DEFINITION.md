@@ -63,7 +63,7 @@ Observation and from Lit.survey|Requirements|
   includes  entering the number of parts to be cut.   
   
    ##  Problem Definition:
-"Design a Paper Cutting Machine which cuts the paper in a linear manner and is user friendly. The cost must not exceed 5000 rupees. It should be portable with dimensions of 32cm*32cm ,the machine should not weigh more than 5kgs. It should cut only an A4 size paper into slices of a particular length. It must give the indication when paper is inserted and even after the process is completed.   
+"Design a Paper Cutting Machine which cuts the paper in a linear manner and is user friendly. The cost must not exceed 4000 rupees. It should be portable with dimensions of 32cm*32cm ,the machine should not weigh more than 5kgs. It should cut only an A4 size paper into slices of a particular length. It must give the indication when paper is not inserted.   
 
 
 
