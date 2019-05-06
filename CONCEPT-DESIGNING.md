@@ -1,7 +1,7 @@
 
 
 # _CONCEPTUAL DESIGN_
-![Capture](https://user-images.githubusercontent.com/46929415/56865831-034dab00-69f0-11e9-862f-cacf6d11ce06.PNG)
+![pp](https://user-images.githubusercontent.com/46929415/57210873-e0c51e80-6ffb-11e9-9f8a-ba6a19545772.PNG)
 
 
 ## List of Functions
